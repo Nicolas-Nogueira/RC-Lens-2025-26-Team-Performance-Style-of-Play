@@ -3,15 +3,19 @@ import soccerdata as sd
 
 LEAGUE = 'FRA-Ligue 1'
 SEASON = '2526'
+TEAM = 'Lens'
 
 fbref = sd.FBref(leagues=LEAGUE, seasons=SEASON)
 sched = fbref.read_schedule().reset_index()
-team_match_stats = fbref.read_team_match_stats(stat_type="schedule", team="Lens")
-
 
 # --- performance ---
-# match context [NEW]: date, home/away, opponent, result, points
+# match context: date, home/away,opponent,result, 'GF' , 'GA'
+lens_matches = fbref.read_team_match_stats(stat_type="schedule", team=TEAM).reset_index()
+print(lens_matches.columns.tolist())      # check the real column names first
+print(lens_matches[['date', 'venue', 'opponent', 'result', 'GF', 'GA', 'points']])
+lens_matches.to_csv("lens_matches_2526.csv")
 # standing: points, W/D/L, goal difference, league position over time
+
 # xG for, xG against [NEW: against]
 # goals scored, goals conceded
 # opponent strength (Elo)
