@@ -1,0 +1,1144 @@
+game_id,game,period,minute,second,player,type,outcome_type,x,y,opponent,passes_before_action
+1911276,2025-08-24 Le Havre-Lens,FirstHalf,1,3.0,Jonathan Gradit,Interception,Successful,61.1,20.3,Le Havre,9
+1911276,2025-08-24 Le Havre-Lens,FirstHalf,1,6.0,Rayan Fofana,Foul,Successful,76.7,19.2,Le Havre,0
+1911276,2025-08-24 Le Havre-Lens,FirstHalf,2,9.0,Fode Sylla,Foul,Unsuccessful,90.1,52.6,Le Havre,0
+1911276,2025-08-24 Le Havre-Lens,FirstHalf,6,24.0,Rayan Fofana,Foul,Successful,53.3,26.6,Le Havre,13
+1911276,2025-08-24 Le Havre-Lens,FirstHalf,7,3.0,,Foul,Successful,89.4,61.8,Le Havre,0
+1911276,2025-08-24 Le Havre-Lens,FirstHalf,15,27.0,Rayan Fofana,Foul,Successful,44.2,30.7,Le Havre,24
+1911276,2025-08-24 Le Havre-Lens,FirstHalf,26,4.0,Jonathan Gradit,Interception,Successful,60.8,7.3,Le Havre,34
+1911276,2025-08-24 Le Havre-Lens,FirstHalf,27,47.0,Wesley Saïd,Foul,Unsuccessful,62.3,66.8,Le Havre,3
+1911276,2025-08-24 Le Havre-Lens,FirstHalf,28,26.0,Rayan Fofana,Foul,Unsuccessful,68.5,77.7,Le Havre,4
+1911276,2025-08-24 Le Havre-Lens,FirstHalf,30,26.0,Rayan Fofana,Foul,Successful,53.8,42.2,Le Havre,11
+1911276,2025-08-24 Le Havre-Lens,FirstHalf,31,4.0,Deiver Machado,Foul,Unsuccessful,62.5,80.6,Le Havre,0
+1911276,2025-08-24 Le Havre-Lens,FirstHalf,33,57.0,Wesley Saïd,Foul,Unsuccessful,80.6,72.2,Le Havre,15
+1911276,2025-08-24 Le Havre-Lens,FirstHalf,37,11.0,Rayan Fofana,Foul,Unsuccessful,41.6,25.5,Le Havre,20
+1911276,2025-08-24 Le Havre-Lens,FirstHalf,38,31.0,Florian Thauvin,Foul,Successful,42.5,84.6,Le Havre,3
+1911276,2025-08-24 Le Havre-Lens,FirstHalf,44,46.0,Rayan Fofana,Foul,Successful,40.4,17.4,Le Havre,20
+1911276,2025-08-24 Le Havre-Lens,SecondHalf,46,35.0,Rayan Fofana,Foul,Successful,45.5,68.8,Le Havre,5
+1911276,2025-08-24 Le Havre-Lens,SecondHalf,56,56.0,Matthieu Udol,Interception,Successful,59.5,88.4,Le Havre,23
+1911276,2025-08-24 Le Havre-Lens,SecondHalf,59,33.0,Adrien Thomasson,Foul,Unsuccessful,73.2,10.4,Le Havre,11
+1911276,2025-08-24 Le Havre-Lens,SecondHalf,63,13.0,Matthieu Udol,Tackle,Successful,73.1,52.6,Le Havre,12
+1911276,2025-08-24 Le Havre-Lens,SecondHalf,64,23.0,Wesley Saïd,Foul,Unsuccessful,43.8,94.8,Le Havre,9
+1911276,2025-08-24 Le Havre-Lens,SecondHalf,67,45.0,Wesley Saïd,Foul,Unsuccessful,86.8,49.8,Le Havre,12
+1911276,2025-08-24 Le Havre-Lens,SecondHalf,75,50.0,Deiver Machado,Foul,Unsuccessful,75.0,73.0,Le Havre,34
+1911276,2025-08-24 Le Havre-Lens,SecondHalf,79,58.0,Morgan Guilavogui,Interception,Successful,52.7,17.7,Le Havre,24
+1911276,2025-08-24 Le Havre-Lens,SecondHalf,82,22.0,Morgan Guilavogui,Tackle,Unsuccessful,44.3,26.4,Le Havre,11
+1911276,2025-08-24 Le Havre-Lens,SecondHalf,82,56.0,Morgan Guilavogui,Foul,Successful,56.4,32.1,Le Havre,3
+1911276,2025-08-24 Le Havre-Lens,SecondHalf,84,57.0,Matthieu Udol,Challenge,Unsuccessful,44.9,76.6,Le Havre,3
+1911276,2025-08-24 Le Havre-Lens,SecondHalf,84,58.0,Mamadou Sangaré,Challenge,Unsuccessful,43.1,70.9,Le Havre,0
+1911276,2025-08-24 Le Havre-Lens,SecondHalf,85,46.0,Florian Sotoca,Foul,Successful,63.0,67.4,Le Havre,0
+1911276,2025-08-24 Le Havre-Lens,SecondHalf,91,44.0,Andrija Bulatovic,Foul,Unsuccessful,75.2,94.0,Le Havre,7
+1911276,2025-08-24 Le Havre-Lens,SecondHalf,93,21.0,Jonathan Gradit,Interception,Successful,55.0,5.9,Le Havre,5
+1911284,2025-08-16 Lens-Lyon,FirstHalf,1,4.0,Adrien Thomasson,Tackle,Unsuccessful,41.7,20.8,Lyon,8
+1911284,2025-08-16 Lens-Lyon,FirstHalf,3,31.0,Matthieu Udol,Interception,Successful,68.5,93.2,Lyon,3
+1911284,2025-08-16 Lens-Lyon,FirstHalf,3,40.0,Matthieu Udol,Foul,Successful,87.8,88.1,Lyon,0
+1911284,2025-08-16 Lens-Lyon,FirstHalf,9,53.0,Adrien Thomasson,Interception,Successful,44.2,78.5,Lyon,23
+1911284,2025-08-16 Lens-Lyon,FirstHalf,19,44.0,Deiver Machado,Tackle,Unsuccessful,65.5,86.9,Lyon,35
+1911284,2025-08-16 Lens-Lyon,FirstHalf,20,56.0,Morgan Guilavogui,Tackle,Successful,66.4,33.8,Lyon,7
+1911284,2025-08-16 Lens-Lyon,FirstHalf,23,11.0,Morgan Guilavogui,Foul,Unsuccessful,92.1,43.7,Lyon,4
+1911284,2025-08-16 Lens-Lyon,FirstHalf,24,11.0,Matthieu Udol,Tackle,Successful,57.7,49.0,Lyon,7
+1911284,2025-08-16 Lens-Lyon,FirstHalf,26,33.0,Morgan Guilavogui,Foul,Unsuccessful,81.3,81.0,Lyon,12
+1911284,2025-08-16 Lens-Lyon,FirstHalf,27,32.0,Deiver Machado,Foul,Unsuccessful,66.8,79.4,Lyon,1
+1911284,2025-08-16 Lens-Lyon,FirstHalf,29,40.0,Matthieu Udol,Interception,Successful,43.5,62.0,Lyon,5
+1911284,2025-08-16 Lens-Lyon,FirstHalf,33,0.0,Deiver Machado,Foul,Successful,59.4,95.0,Lyon,5
+1911284,2025-08-16 Lens-Lyon,FirstHalf,35,50.0,Rayan Fofana,Interception,Successful,70.7,53.0,Lyon,10
+1911284,2025-08-16 Lens-Lyon,FirstHalf,46,41.0,Deiver Machado,Foul,Successful,62.0,90.0,Lyon,17
+1911284,2025-08-16 Lens-Lyon,FirstHalf,47,6.0,Wesley Saïd,Foul,Unsuccessful,71.0,15.2,Lyon,0
+1911284,2025-08-16 Lens-Lyon,SecondHalf,45,41.0,Rayan Fofana,Foul,Successful,95.6,14.6,Lyon,3
+1911284,2025-08-16 Lens-Lyon,SecondHalf,46,49.0,Andy Diouf,Tackle,Unsuccessful,87.4,33.4,Lyon,0
+1911284,2025-08-16 Lens-Lyon,SecondHalf,49,27.0,Samson Baidoo,Challenge,Unsuccessful,54.4,9.2,Lyon,8
+1911284,2025-08-16 Lens-Lyon,SecondHalf,55,9.0,Morgan Guilavogui,Foul,Successful,40.5,78.4,Lyon,3
+1911284,2025-08-16 Lens-Lyon,SecondHalf,60,2.0,Adrien Thomasson,Foul,Successful,56.8,17.0,Lyon,12
+1911284,2025-08-16 Lens-Lyon,SecondHalf,64,50.0,Malang Sarr,Interception,Successful,58.8,38.0,Lyon,3
+1911284,2025-08-16 Lens-Lyon,SecondHalf,66,2.0,Malang Sarr,Tackle,Unsuccessful,54.6,71.6,Lyon,3
+1911284,2025-08-16 Lens-Lyon,SecondHalf,69,41.0,Wesley Saïd,Foul,Unsuccessful,42.2,32.4,Lyon,9
+1911284,2025-08-16 Lens-Lyon,SecondHalf,72,7.0,Adrien Thomasson,Interception,Successful,66.1,62.7,Lyon,19
+1911284,2025-08-16 Lens-Lyon,SecondHalf,72,34.0,,Foul,Successful,66.7,91.3,Lyon,3
+1911284,2025-08-16 Lens-Lyon,SecondHalf,80,57.0,Samson Baidoo,Foul,Unsuccessful,82.8,7.2,Lyon,6
+1911284,2025-08-16 Lens-Lyon,SecondHalf,85,53.0,Samson Baidoo,Foul,Unsuccessful,73.9,42.3,Lyon,2
+1911284,2025-08-16 Lens-Lyon,SecondHalf,87,31.0,Samson Baidoo,Foul,Unsuccessful,69.6,11.8,Lyon,3
+1911284,2025-08-16 Lens-Lyon,SecondHalf,88,15.0,Adrien Thomasson,Challenge,Unsuccessful,51.4,13.2,Lyon,0
+1911284,2025-08-16 Lens-Lyon,SecondHalf,88,15.0,Florian Sotoca,Challenge,Unsuccessful,47.3,13.0,Lyon,0
+1911284,2025-08-16 Lens-Lyon,SecondHalf,88,37.0,Adrien Thomasson,Challenge,Unsuccessful,65.8,64.5,Lyon,3
+1911284,2025-08-16 Lens-Lyon,SecondHalf,90,47.0,Florian Sotoca,Foul,Unsuccessful,90.2,47.0,Lyon,16
+1911284,2025-08-16 Lens-Lyon,SecondHalf,92,15.0,Morgan Guilavogui,Foul,Successful,59.3,94.6,Lyon,0
+1911284,2025-08-16 Lens-Lyon,SecondHalf,92,54.0,Adrien Thomasson,Foul,Successful,76.5,94.9,Lyon,0
+1911284,2025-08-16 Lens-Lyon,SecondHalf,93,41.0,Saud Abdulhamid,Foul,Successful,73.4,9.4,Lyon,0
+1911294,2025-09-28 Rennes-Lens,FirstHalf,0,44.0,Mamadou Sangaré,Interception,Successful,71.0,23.1,Rennes,1
+1911294,2025-09-28 Rennes-Lens,FirstHalf,0,50.0,Jonathan Gradit,Foul,Unsuccessful,42.8,33.8,Rennes,1
+1911294,2025-09-28 Rennes-Lens,FirstHalf,4,36.0,Wesley Saïd,Challenge,Unsuccessful,71.2,90.3,Rennes,9
+1911294,2025-09-28 Rennes-Lens,FirstHalf,8,14.0,Wesley Saïd,Tackle,Successful,47.8,83.1,Rennes,22
+1911294,2025-09-28 Rennes-Lens,FirstHalf,8,26.0,Mamadou Sangaré,Tackle,Unsuccessful,75.8,36.2,Rennes,1
+1911294,2025-09-28 Rennes-Lens,FirstHalf,15,23.0,Odsonne Édouard,Foul,Successful,64.8,77.6,Rennes,15
+1911294,2025-09-28 Rennes-Lens,FirstHalf,18,52.0,Odsonne Édouard,Challenge,Unsuccessful,55.2,90.8,Rennes,12
+1911294,2025-09-28 Rennes-Lens,FirstHalf,20,41.0,Wesley Saïd,Tackle,Unsuccessful,89.1,94.2,Rennes,7
+1911294,2025-09-28 Rennes-Lens,FirstHalf,25,26.0,Odsonne Édouard,Foul,Successful,45.9,46.3,Rennes,18
+1911294,2025-09-28 Rennes-Lens,FirstHalf,29,24.0,Matthieu Udol,Foul,Unsuccessful,91.2,94.3,Rennes,9
+1911294,2025-09-28 Rennes-Lens,FirstHalf,32,33.0,Adrien Thomasson,Foul,Unsuccessful,43.8,65.5,Rennes,12
+1911294,2025-09-28 Rennes-Lens,FirstHalf,35,2.0,Adrien Thomasson,Challenge,Unsuccessful,74.2,21.2,Rennes,1
+1911294,2025-09-28 Rennes-Lens,FirstHalf,35,5.0,Florian Thauvin,Interception,Successful,63.4,9.6,Rennes,0
+1911294,2025-09-28 Rennes-Lens,FirstHalf,35,17.0,Florian Thauvin,Foul,Successful,69.8,44.6,Rennes,0
+1911294,2025-09-28 Rennes-Lens,FirstHalf,36,20.0,Matthieu Udol,Foul,Unsuccessful,96.8,69.6,Rennes,0
+1911294,2025-09-28 Rennes-Lens,FirstHalf,37,9.0,Odsonne Édouard,Foul,Unsuccessful,68.0,65.4,Rennes,1
+1911294,2025-09-28 Rennes-Lens,FirstHalf,38,38.0,Odsonne Édouard,Foul,Unsuccessful,64.8,80.0,Rennes,5
+1911294,2025-09-28 Rennes-Lens,FirstHalf,39,33.0,Adrien Thomasson,Foul,Unsuccessful,53.8,86.8,Rennes,6
+1911294,2025-09-28 Rennes-Lens,SecondHalf,51,9.0,Mamadou Sangaré,Tackle,Unsuccessful,77.7,66.7,Rennes,32
+1911294,2025-09-28 Rennes-Lens,SecondHalf,51,13.0,Adrien Thomasson,Tackle,Successful,68.9,91.4,Rennes,2
+1911294,2025-09-28 Rennes-Lens,SecondHalf,55,15.0,Matthieu Udol,Foul,Unsuccessful,95.7,51.8,Rennes,5
+1911294,2025-09-28 Rennes-Lens,SecondHalf,56,33.0,Odsonne Édouard,Challenge,Unsuccessful,45.8,49.8,Rennes,4
+1911294,2025-09-28 Rennes-Lens,SecondHalf,56,34.0,Adrien Thomasson,Tackle,Unsuccessful,47.2,52.6,Rennes,0
+1911294,2025-09-28 Rennes-Lens,SecondHalf,57,0.0,Ruben Aguilar,Foul,Unsuccessful,65.8,30.7,Rennes,1
+1911294,2025-09-28 Rennes-Lens,SecondHalf,61,26.0,Malang Sarr,Challenge,Unsuccessful,43.0,61.4,Rennes,9
+1911294,2025-09-28 Rennes-Lens,SecondHalf,61,33.0,Adrien Thomasson,Tackle,Unsuccessful,45.0,92.2,Rennes,1
+1911294,2025-09-28 Rennes-Lens,SecondHalf,63,21.0,Adrien Thomasson,Tackle,Successful,75.6,8.6,Rennes,3
+1911294,2025-09-28 Rennes-Lens,SecondHalf,63,23.0,Adrien Thomasson,Foul,Successful,80.7,14.2,Rennes,0
+1911294,2025-09-28 Rennes-Lens,SecondHalf,65,15.0,Florian Thauvin,Foul,Successful,62.4,4.8,Rennes,3
+1911294,2025-09-28 Rennes-Lens,SecondHalf,69,32.0,Mamadou Sangaré,Tackle,Successful,46.3,23.9,Rennes,16
+1911294,2025-09-28 Rennes-Lens,SecondHalf,78,30.0,Morgan Guilavogui,Challenge,Unsuccessful,54.2,55.4,Rennes,24
+1911294,2025-09-28 Rennes-Lens,SecondHalf,84,21.0,Morgan Guilavogui,Tackle,Unsuccessful,71.2,15.0,Rennes,18
+1911294,2025-09-28 Rennes-Lens,SecondHalf,84,23.0,Morgan Guilavogui,Foul,Successful,68.4,8.6,Rennes,0
+1911294,2025-09-28 Rennes-Lens,SecondHalf,87,35.0,Rayan Fofana,Foul,Successful,60.2,92.9,Rennes,4
+1911295,2025-08-29 Lens-Brest,FirstHalf,1,12.0,Mamadou Sangaré,Challenge,Unsuccessful,66.3,32.1,Brest,9
+1911295,2025-08-29 Lens-Brest,FirstHalf,6,22.0,Jonathan Gradit,Foul,Successful,75.2,6.2,Brest,10
+1911295,2025-08-29 Lens-Brest,FirstHalf,8,2.0,Florian Thauvin,Tackle,Successful,87.9,8.2,Brest,0
+1911295,2025-08-29 Lens-Brest,FirstHalf,8,34.0,Malang Sarr,Interception,Successful,53.4,16.2,Brest,2
+1911295,2025-08-29 Lens-Brest,FirstHalf,16,31.0,Jonathan Gradit,Interception,Successful,62.4,4.9,Brest,31
+1911295,2025-08-29 Lens-Brest,FirstHalf,21,3.0,Florian Thauvin,Tackle,Successful,43.0,8.2,Brest,22
+1911295,2025-08-29 Lens-Brest,FirstHalf,24,59.0,Adrien Thomasson,Challenge,Unsuccessful,70.9,32.6,Brest,8
+1911295,2025-08-29 Lens-Brest,FirstHalf,29,12.0,,Foul,Successful,84.2,17.4,Brest,3
+1911295,2025-08-29 Lens-Brest,FirstHalf,30,52.0,Wesley Saïd,Foul,Successful,46.5,79.0,Brest,0
+1911295,2025-08-29 Lens-Brest,FirstHalf,32,48.0,Matthieu Udol,Foul,Unsuccessful,92.4,66.6,Brest,0
+1911295,2025-08-29 Lens-Brest,FirstHalf,34,45.0,Rayan Fofana,Foul,Successful,46.3,12.9,Brest,1
+1911295,2025-08-29 Lens-Brest,FirstHalf,35,58.0,,Foul,Successful,46.6,48.8,Brest,3
+1911295,2025-08-29 Lens-Brest,FirstHalf,37,42.0,Matthieu Udol,Tackle,Unsuccessful,65.2,91.0,Brest,3
+1911295,2025-08-29 Lens-Brest,FirstHalf,44,21.0,Malang Sarr,Interception,Successful,52.2,67.1,Brest,8
+1911295,2025-08-29 Lens-Brest,FirstHalf,44,23.0,Mamadou Sangaré,Foul,Successful,61.2,59.4,Brest,0
+1911295,2025-08-29 Lens-Brest,SecondHalf,47,25.0,Matthieu Udol,Foul,Successful,73.4,64.4,Brest,13
+1911295,2025-08-29 Lens-Brest,SecondHalf,50,11.0,Ruben Aguilar,Challenge,Unsuccessful,58.6,24.2,Brest,4
+1911295,2025-08-29 Lens-Brest,SecondHalf,50,13.0,Ruben Aguilar,Tackle,Successful,47.0,27.0,Brest,0
+1911295,2025-08-29 Lens-Brest,SecondHalf,50,28.0,Matthieu Udol,Tackle,Successful,67.4,89.6,Brest,0
+1911295,2025-08-29 Lens-Brest,SecondHalf,51,7.0,Samson Baidoo,Tackle,Successful,69.1,90.6,Brest,3
+1911295,2025-08-29 Lens-Brest,SecondHalf,52,55.0,Florian Thauvin,Foul,Successful,41.6,26.8,Brest,4
+1911295,2025-08-29 Lens-Brest,SecondHalf,54,20.0,Rayan Fofana,Foul,Successful,88.8,36.9,Brest,3
+1911295,2025-08-29 Lens-Brest,SecondHalf,63,49.0,Mamadou Sangaré,Interception,Successful,58.0,9.8,Brest,7
+1911295,2025-08-29 Lens-Brest,SecondHalf,67,6.0,Jonathan Gradit,Foul,Unsuccessful,87.1,48.2,Brest,0
+1911295,2025-08-29 Lens-Brest,SecondHalf,71,11.0,Jonathan Gradit,Challenge,Unsuccessful,61.3,12.7,Brest,0
+1911295,2025-08-29 Lens-Brest,SecondHalf,73,52.0,Florian Thauvin,Tackle,Successful,79.2,5.8,Brest,3
+1911295,2025-08-29 Lens-Brest,SecondHalf,73,58.0,Ruben Aguilar,Tackle,Unsuccessful,83.6,9.0,Brest,0
+1911295,2025-08-29 Lens-Brest,SecondHalf,74,4.0,Jonathan Gradit,Foul,Unsuccessful,67.8,7.6,Brest,1
+1911295,2025-08-29 Lens-Brest,SecondHalf,87,20.0,Wesley Saïd,Foul,Unsuccessful,75.1,50.8,Brest,10
+1911301,2025-10-04 Auxerre-Lens,FirstHalf,10,30.0,Ruben Aguilar,Foul,Unsuccessful,75.3,53.9,Auxerre,37
+1911301,2025-10-04 Auxerre-Lens,FirstHalf,14,30.0,Mamadou Sangaré,Foul,Unsuccessful,54.0,57.0,Auxerre,16
+1911301,2025-10-04 Auxerre-Lens,FirstHalf,17,11.0,Matthieu Udol,Foul,Unsuccessful,43.4,93.5,Auxerre,10
+1911301,2025-10-04 Auxerre-Lens,FirstHalf,19,37.0,Malang Sarr,Tackle,Unsuccessful,61.0,78.0,Auxerre,13
+1911301,2025-10-04 Auxerre-Lens,FirstHalf,21,34.0,Matthieu Udol,Interception,Successful,60.4,96.7,Auxerre,6
+1911301,2025-10-04 Auxerre-Lens,FirstHalf,25,35.0,Adrien Thomasson,Foul,Unsuccessful,65.0,34.4,Auxerre,14
+1911301,2025-10-04 Auxerre-Lens,FirstHalf,29,18.0,Ruben Aguilar,Interception,Successful,75.3,8.2,Auxerre,30
+1911301,2025-10-04 Auxerre-Lens,FirstHalf,29,24.0,Mamadou Sangaré,Challenge,Unsuccessful,79.0,17.9,Auxerre,3
+1911301,2025-10-04 Auxerre-Lens,FirstHalf,32,24.0,Mamadou Sangaré,Foul,Successful,62.2,30.2,Auxerre,4
+1911301,2025-10-04 Auxerre-Lens,FirstHalf,37,19.0,Adrien Thomasson,Foul,Unsuccessful,91.0,73.2,Auxerre,8
+1911301,2025-10-04 Auxerre-Lens,FirstHalf,42,12.0,Rayan Fofana,Foul,Unsuccessful,85.3,38.8,Auxerre,6
+1911301,2025-10-04 Auxerre-Lens,FirstHalf,45,49.0,Ismaëlo Ganiou,Foul,Unsuccessful,41.6,41.8,Auxerre,7
+1911301,2025-10-04 Auxerre-Lens,SecondHalf,49,4.0,Adrien Thomasson,Challenge,Unsuccessful,61.6,79.0,Auxerre,24
+1911301,2025-10-04 Auxerre-Lens,SecondHalf,52,2.0,Wesley Saïd,Foul,Unsuccessful,59.0,85.6,Auxerre,7
+1911301,2025-10-04 Auxerre-Lens,SecondHalf,53,34.0,Adrien Thomasson,Tackle,Unsuccessful,64.4,90.6,Auxerre,8
+1911301,2025-10-04 Auxerre-Lens,SecondHalf,63,4.0,Adrien Thomasson,Tackle,Successful,87.8,93.6,Auxerre,38
+1911301,2025-10-04 Auxerre-Lens,SecondHalf,64,3.0,Wesley Saïd,Interception,Successful,55.4,66.1,Auxerre,0
+1911301,2025-10-04 Auxerre-Lens,SecondHalf,65,22.0,Ismaëlo Ganiou,Interception,Successful,61.0,15.1,Auxerre,3
+1911301,2025-10-04 Auxerre-Lens,SecondHalf,65,29.0,Florian Thauvin,Foul,Unsuccessful,70.2,10.0,Auxerre,0
+1911301,2025-10-04 Auxerre-Lens,SecondHalf,67,5.0,Rayan Fofana,Interception,Successful,42.6,15.1,Auxerre,3
+1911301,2025-10-04 Auxerre-Lens,SecondHalf,67,9.0,Rayan Fofana,Foul,Successful,42.4,38.2,Auxerre,0
+1911301,2025-10-04 Auxerre-Lens,SecondHalf,69,23.0,Wesley Saïd,Foul,Unsuccessful,46.6,73.2,Auxerre,4
+1911301,2025-10-04 Auxerre-Lens,SecondHalf,70,0.0,Matthieu Udol,Foul,Unsuccessful,62.2,91.6,Auxerre,3
+1911301,2025-10-04 Auxerre-Lens,SecondHalf,85,4.0,Abdallah Sima,Tackle,Successful,82.2,87.8,Auxerre,32
+1911301,2025-10-04 Auxerre-Lens,SecondHalf,91,43.0,Malang Sarr,Foul,Unsuccessful,51.8,7.8,Auxerre,14
+1911301,2025-10-04 Auxerre-Lens,SecondHalf,93,5.0,Ruben Aguilar,Tackle,Unsuccessful,81.2,8.5,Auxerre,1
+1911306,2025-10-25 Lens-Marseille,FirstHalf,6,50.0,Mamadou Sangaré,Foul,Successful,59.6,13.2,Marseille,30
+1911306,2025-10-25 Lens-Marseille,FirstHalf,7,35.0,Wesley Saïd,Challenge,Unsuccessful,80.2,69.8,Marseille,2
+1911306,2025-10-25 Lens-Marseille,FirstHalf,9,56.0,Mamadou Sangaré,Foul,Unsuccessful,42.3,14.6,Marseille,19
+1911306,2025-10-25 Lens-Marseille,FirstHalf,18,43.0,Odsonne Édouard,Foul,Successful,87.8,61.0,Marseille,67
+1911306,2025-10-25 Lens-Marseille,FirstHalf,24,5.0,Wesley Saïd,Interception,Successful,61.7,54.3,Marseille,10
+1911306,2025-10-25 Lens-Marseille,FirstHalf,24,13.0,Ruben Aguilar,Interception,Successful,61.9,20.0,Marseille,1
+1911306,2025-10-25 Lens-Marseille,FirstHalf,26,24.0,Mamadou Sangaré,Foul,Successful,54.0,73.0,Marseille,13
+1911306,2025-10-25 Lens-Marseille,FirstHalf,33,11.0,Adrien Thomasson,Foul,Unsuccessful,66.2,12.1,Marseille,20
+1911306,2025-10-25 Lens-Marseille,FirstHalf,38,6.0,Adrien Thomasson,Challenge,Unsuccessful,41.4,45.6,Marseille,45
+1911306,2025-10-25 Lens-Marseille,FirstHalf,39,31.0,Florian Thauvin,Challenge,Unsuccessful,43.9,20.4,Marseille,6
+1911306,2025-10-25 Lens-Marseille,FirstHalf,45,8.0,Adrien Thomasson,Tackle,Unsuccessful,55.6,40.2,Marseille,35
+1911306,2025-10-25 Lens-Marseille,FirstHalf,45,17.0,Mamadou Sangaré,Interception,Successful,62.2,19.5,Marseille,3
+1911306,2025-10-25 Lens-Marseille,SecondHalf,53,30.0,Mamadou Sangaré,Tackle,Unsuccessful,59.0,27.5,Marseille,39
+1911306,2025-10-25 Lens-Marseille,SecondHalf,56,30.0,Odsonne Édouard,Foul,Unsuccessful,42.6,61.6,Marseille,16
+1911306,2025-10-25 Lens-Marseille,SecondHalf,61,5.0,Samson Baidoo,Interception,Successful,44.8,76.8,Marseille,23
+1911306,2025-10-25 Lens-Marseille,SecondHalf,69,21.0,Florian Thauvin,Tackle,Successful,41.0,8.5,Marseille,55
+1911306,2025-10-25 Lens-Marseille,SecondHalf,81,37.0,Adrien Thomasson,Tackle,Successful,43.2,68.7,Marseille,53
+1911306,2025-10-25 Lens-Marseille,SecondHalf,83,24.0,Matthieu Udol,Tackle,Unsuccessful,90.6,58.4,Marseille,5
+1911306,2025-10-25 Lens-Marseille,SecondHalf,83,32.0,Morgan Guilavogui,Foul,Unsuccessful,78.4,73.2,Marseille,2
+1911306,2025-10-25 Lens-Marseille,SecondHalf,86,16.0,Morgan Guilavogui,Foul,Unsuccessful,65.3,87.1,Marseille,8
+1911306,2025-10-25 Lens-Marseille,SecondHalf,87,38.0,Mamadou Sangaré,Foul,Unsuccessful,46.2,30.5,Marseille,10
+1911306,2025-10-25 Lens-Marseille,SecondHalf,91,43.0,Rayan Fofana,Challenge,Unsuccessful,77.8,34.4,Marseille,4
+1911326,2025-10-19 Lens-Paris FC,FirstHalf,1,2.0,Florian Thauvin,Tackle,Successful,83.6,61.8,Paris FC,11
+1911326,2025-10-19 Lens-Paris FC,FirstHalf,1,30.0,Matthieu Udol,Tackle,Successful,80.2,86.0,Paris FC,2
+1911326,2025-10-19 Lens-Paris FC,FirstHalf,6,3.0,Mamadou Sangaré,Tackle,Successful,63.1,17.0,Paris FC,25
+1911326,2025-10-19 Lens-Paris FC,FirstHalf,6,55.0,Morgan Guilavogui,Foul,Successful,86.2,66.3,Paris FC,2
+1911326,2025-10-19 Lens-Paris FC,FirstHalf,13,22.0,Adrien Thomasson,Foul,Unsuccessful,63.0,26.3,Paris FC,25
+1911326,2025-10-19 Lens-Paris FC,FirstHalf,13,42.0,Florian Thauvin,Tackle,Successful,45.8,25.5,Paris FC,8
+1911326,2025-10-19 Lens-Paris FC,FirstHalf,25,8.0,Jonathan Gradit,Interception,Successful,67.6,3.8,Paris FC,48
+1911326,2025-10-19 Lens-Paris FC,FirstHalf,29,57.0,Samson Baidoo,Foul,Unsuccessful,46.8,46.9,Paris FC,15
+1911326,2025-10-19 Lens-Paris FC,FirstHalf,31,53.0,Malang Sarr,Tackle,Successful,54.8,89.9,Paris FC,10
+1911326,2025-10-19 Lens-Paris FC,FirstHalf,33,39.0,Ruben Aguilar,Interception,Successful,67.5,11.9,Paris FC,17
+1911326,2025-10-19 Lens-Paris FC,FirstHalf,35,19.0,Mamadou Sangaré,Interception,Successful,46.2,74.7,Paris FC,3
+1911326,2025-10-19 Lens-Paris FC,FirstHalf,38,30.0,Adrien Thomasson,Tackle,Successful,86.0,93.0,Paris FC,24
+1911326,2025-10-19 Lens-Paris FC,FirstHalf,44,24.0,Samson Baidoo,Foul,Unsuccessful,43.4,91.5,Paris FC,43
+1911326,2025-10-19 Lens-Paris FC,FirstHalf,47,30.0,Matthieu Udol,Foul,Unsuccessful,95.5,47.8,Paris FC,13
+1911326,2025-10-19 Lens-Paris FC,SecondHalf,48,9.0,Ruben Aguilar,Foul,Unsuccessful,88.6,15.5,Paris FC,9
+1911326,2025-10-19 Lens-Paris FC,SecondHalf,50,44.0,Adrien Thomasson,Foul,Unsuccessful,65.0,89.2,Paris FC,5
+1911326,2025-10-19 Lens-Paris FC,SecondHalf,52,43.0,Florian Thauvin,Foul,Unsuccessful,87.0,15.8,Paris FC,9
+1911326,2025-10-19 Lens-Paris FC,SecondHalf,53,53.0,Adrien Thomasson,Foul,Successful,64.0,82.3,Paris FC,14
+1911326,2025-10-19 Lens-Paris FC,SecondHalf,54,52.0,Mamadou Sangaré,Tackle,Unsuccessful,73.4,46.2,Paris FC,0
+1911326,2025-10-19 Lens-Paris FC,SecondHalf,56,13.0,Jonathan Gradit,Tackle,Successful,70.0,42.4,Paris FC,0
+1911326,2025-10-19 Lens-Paris FC,SecondHalf,56,31.0,Ruben Aguilar,Challenge,Unsuccessful,57.8,11.2,Paris FC,1
+1911326,2025-10-19 Lens-Paris FC,SecondHalf,56,42.0,Mamadou Sangaré,Challenge,Unsuccessful,40.0,47.8,Paris FC,3
+1911326,2025-10-19 Lens-Paris FC,SecondHalf,59,12.0,Mamadou Sangaré,Challenge,Unsuccessful,60.0,78.8,Paris FC,14
+1911326,2025-10-19 Lens-Paris FC,SecondHalf,59,16.0,Adrien Thomasson,Tackle,Unsuccessful,44.2,89.8,Paris FC,2
+1911326,2025-10-19 Lens-Paris FC,SecondHalf,61,16.0,Mamadou Sangaré,Tackle,Successful,63.2,58.7,Paris FC,10
+1911326,2025-10-19 Lens-Paris FC,SecondHalf,63,6.0,Ruben Aguilar,Tackle,Successful,62.6,12.6,Paris FC,3
+1911326,2025-10-19 Lens-Paris FC,SecondHalf,68,17.0,Mamadou Sangaré,Interception,Successful,72.8,3.6,Paris FC,7
+1911326,2025-10-19 Lens-Paris FC,SecondHalf,68,54.0,Ruben Aguilar,Foul,Successful,79.4,3.4,Paris FC,4
+1911326,2025-10-19 Lens-Paris FC,SecondHalf,72,52.0,Morgan Guilavogui,Foul,Successful,67.8,30.8,Paris FC,1
+1911326,2025-10-19 Lens-Paris FC,SecondHalf,77,11.0,Saud Abdulhamid,Interception,Successful,56.6,7.2,Paris FC,17
+1911326,2025-10-19 Lens-Paris FC,SecondHalf,80,40.0,Malang Sarr,Tackle,Successful,57.6,93.0,Paris FC,12
+1911326,2025-10-19 Lens-Paris FC,SecondHalf,82,16.0,Morgan Guilavogui,Tackle,Unsuccessful,69.8,81.8,Paris FC,2
+1911326,2025-10-19 Lens-Paris FC,SecondHalf,87,56.0,Morgan Guilavogui,Tackle,Successful,59.0,5.8,Paris FC,28
+1911326,2025-10-19 Lens-Paris FC,SecondHalf,91,24.0,Adrien Thomasson,Foul,Unsuccessful,60.4,42.4,Paris FC,20
+1911326,2025-10-19 Lens-Paris FC,SecondHalf,92,8.0,Morgan Guilavogui,Foul,Unsuccessful,93.9,28.8,Paris FC,7
+1911331,2025-10-29 Metz-Lens,FirstHalf,4,29.0,Deiver Machado,Foul,Successful,56.2,93.4,Metz,36
+1911331,2025-10-29 Metz-Lens,FirstHalf,5,25.0,Jonathan Gradit,Foul,Successful,66.9,4.5,Metz,0
+1911331,2025-10-29 Metz-Lens,FirstHalf,12,26.0,Adrien Thomasson,Foul,Successful,67.3,71.8,Metz,20
+1911331,2025-10-29 Metz-Lens,FirstHalf,15,33.0,Saud Abdulhamid,Challenge,Unsuccessful,54.2,38.0,Metz,1
+1911331,2025-10-29 Metz-Lens,FirstHalf,20,18.0,Adrien Thomasson,Tackle,Successful,72.1,12.4,Metz,5
+1911331,2025-10-29 Metz-Lens,FirstHalf,20,59.0,Jonathan Gradit,Foul,Successful,47.2,57.0,Metz,4
+1911331,2025-10-29 Metz-Lens,FirstHalf,22,23.0,Adrien Thomasson,Foul,Unsuccessful,60.8,80.4,Metz,0
+1911331,2025-10-29 Metz-Lens,FirstHalf,30,27.0,Mamadou Sangaré,Foul,Unsuccessful,60.6,85.6,Metz,34
+1911331,2025-10-29 Metz-Lens,FirstHalf,30,50.0,Abdallah Sima,Challenge,Unsuccessful,65.4,88.8,Metz,4
+1911331,2025-10-29 Metz-Lens,FirstHalf,31,57.0,Mamadou Sangaré,Interception,Successful,63.4,14.3,Metz,4
+1911331,2025-10-29 Metz-Lens,FirstHalf,33,28.0,Mamadou Sangaré,Foul,Unsuccessful,55.8,17.2,Metz,9
+1911331,2025-10-29 Metz-Lens,FirstHalf,34,0.0,Adrien Thomasson,Foul,Unsuccessful,57.7,60.6,Metz,6
+1911331,2025-10-29 Metz-Lens,FirstHalf,39,5.0,Saud Abdulhamid,Foul,Unsuccessful,68.8,14.0,Metz,34
+1911331,2025-10-29 Metz-Lens,FirstHalf,43,55.0,Saud Abdulhamid,Foul,Successful,41.2,4.6,Metz,4
+1911331,2025-10-29 Metz-Lens,FirstHalf,47,2.0,Abdallah Sima,Foul,Unsuccessful,80.0,19.7,Metz,4
+1911331,2025-10-29 Metz-Lens,FirstHalf,49,32.0,Mamadou Sangaré,Foul,Successful,53.8,22.4,Metz,0
+1911331,2025-10-29 Metz-Lens,FirstHalf,50,0.0,Deiver Machado,Foul,Successful,56.2,93.4,Metz,0
+1911331,2025-10-29 Metz-Lens,FirstHalf,50,34.0,Deiver Machado,Foul,Unsuccessful,59.6,82.6,Metz,5
+1911331,2025-10-29 Metz-Lens,SecondHalf,48,26.0,Adrien Thomasson,Foul,Successful,43.6,90.5,Metz,1
+1911331,2025-10-29 Metz-Lens,SecondHalf,50,27.0,Saud Abdulhamid,Challenge,Unsuccessful,56.4,20.5,Metz,11
+1911331,2025-10-29 Metz-Lens,SecondHalf,54,17.0,Florian Thauvin,Tackle,Successful,65.6,96.4,Metz,5
+1911331,2025-10-29 Metz-Lens,SecondHalf,54,40.0,Wesley Saïd,Foul,Unsuccessful,63.2,78.3,Metz,1
+1911331,2025-10-29 Metz-Lens,SecondHalf,55,5.0,Morgan Guilavogui,Foul,Unsuccessful,63.8,75.6,Metz,8
+1911331,2025-10-29 Metz-Lens,SecondHalf,57,30.0,Morgan Guilavogui,Foul,Unsuccessful,73.5,45.8,Metz,21
+1911331,2025-10-29 Metz-Lens,SecondHalf,57,50.0,Morgan Guilavogui,Challenge,Unsuccessful,73.6,61.2,Metz,6
+1911331,2025-10-29 Metz-Lens,SecondHalf,63,12.0,Mamadou Sangaré,Challenge,Unsuccessful,60.2,34.4,Metz,36
+1911331,2025-10-29 Metz-Lens,SecondHalf,63,20.0,Morgan Guilavogui,Foul,Successful,46.0,53.8,Metz,0
+1911331,2025-10-29 Metz-Lens,SecondHalf,67,48.0,Samson Baidoo,Foul,Successful,60.2,92.2,Metz,8
+1911331,2025-10-29 Metz-Lens,SecondHalf,73,24.0,Jonathan Gradit,Foul,Successful,41.5,16.3,Metz,2
+1911331,2025-10-29 Metz-Lens,SecondHalf,78,47.0,Samson Baidoo,Foul,Unsuccessful,91.0,62.9,Metz,8
+1911331,2025-10-29 Metz-Lens,SecondHalf,82,3.0,Adrien Thomasson,Foul,Unsuccessful,47.8,68.5,Metz,4
+1911331,2025-10-29 Metz-Lens,SecondHalf,83,36.0,Mamadou Sangaré,Tackle,Unsuccessful,46.2,23.6,Metz,12
+1911331,2025-10-29 Metz-Lens,SecondHalf,93,24.0,Rayan Fofana,Challenge,Unsuccessful,85.6,92.2,Metz,8
+1911331,2025-10-29 Metz-Lens,SecondHalf,94,19.0,Ruben Aguilar,Interception,Successful,40.7,1.0,Metz,0
+1911331,2025-10-29 Metz-Lens,SecondHalf,96,10.0,Rayan Fofana,Tackle,Unsuccessful,79.8,54.8,Metz,1
+1911331,2025-10-29 Metz-Lens,SecondHalf,96,26.0,Matthieu Udol,Foul,Unsuccessful,70.8,68.4,Metz,1
+1911348,2025-09-14 Paris Saint-Germain-Lens,FirstHalf,1,2.0,Odsonne Édouard,Challenge,Unsuccessful,79.0,76.0,PSG,8
+1911348,2025-09-14 Paris Saint-Germain-Lens,FirstHalf,1,15.0,Jonathan Gradit,Foul,Unsuccessful,50.8,10.6,PSG,3
+1911348,2025-09-14 Paris Saint-Germain-Lens,FirstHalf,2,32.0,Odsonne Édouard,Foul,Unsuccessful,45.0,73.6,PSG,18
+1911348,2025-09-14 Paris Saint-Germain-Lens,FirstHalf,7,1.0,,Foul,Successful,86.0,40.8,PSG,32
+1911348,2025-09-14 Paris Saint-Germain-Lens,FirstHalf,12,1.0,Matthieu Udol,Tackle,Successful,53.1,95.7,PSG,23
+1911348,2025-09-14 Paris Saint-Germain-Lens,FirstHalf,29,0.0,Adrien Thomasson,Foul,Unsuccessful,87.6,29.5,PSG,99
+1911348,2025-09-14 Paris Saint-Germain-Lens,FirstHalf,32,36.0,Malang Sarr,Interception,Successful,65.5,94.8,PSG,19
+1911348,2025-09-14 Paris Saint-Germain-Lens,FirstHalf,37,36.0,Matthieu Udol,Challenge,Unsuccessful,69.5,84.0,PSG,40
+1911348,2025-09-14 Paris Saint-Germain-Lens,FirstHalf,39,56.0,Matthieu Udol,Tackle,Unsuccessful,57.4,79.4,PSG,25
+1911348,2025-09-14 Paris Saint-Germain-Lens,FirstHalf,42,29.0,Ruben Aguilar,Tackle,Successful,56.8,15.6,PSG,25
+1911348,2025-09-14 Paris Saint-Germain-Lens,FirstHalf,44,14.0,Odsonne Édouard,Tackle,Successful,89.6,9.4,PSG,11
+1911348,2025-09-14 Paris Saint-Germain-Lens,FirstHalf,44,50.0,Ruben Aguilar,Foul,Successful,92.2,15.6,PSG,1
+1911348,2025-09-14 Paris Saint-Germain-Lens,FirstHalf,45,57.0,Ruben Aguilar,Interception,Successful,60.1,10.0,PSG,0
+1911348,2025-09-14 Paris Saint-Germain-Lens,SecondHalf,45,58.0,Jonathan Gradit,Interception,Successful,45.2,9.0,PSG,21
+1911348,2025-09-14 Paris Saint-Germain-Lens,SecondHalf,47,28.0,Ruben Aguilar,Interception,Successful,41.3,19.9,PSG,7
+1911348,2025-09-14 Paris Saint-Germain-Lens,SecondHalf,48,27.0,Malang Sarr,Challenge,Unsuccessful,46.2,64.8,PSG,5
+1911348,2025-09-14 Paris Saint-Germain-Lens,SecondHalf,54,57.0,Mamadou Sangaré,Challenge,Unsuccessful,74.3,33.3,PSG,20
+1911348,2025-09-14 Paris Saint-Germain-Lens,SecondHalf,57,7.0,,Foul,Successful,44.6,52.8,PSG,5
+1911348,2025-09-14 Paris Saint-Germain-Lens,SecondHalf,58,11.0,Florian Thauvin,Challenge,Unsuccessful,87.2,21.8,PSG,0
+1911348,2025-09-14 Paris Saint-Germain-Lens,SecondHalf,58,48.0,Florian Thauvin,Foul,Successful,45.8,9.8,PSG,1
+1911348,2025-09-14 Paris Saint-Germain-Lens,SecondHalf,66,46.0,Mamadou Sangaré,Tackle,Unsuccessful,75.5,57.7,PSG,51
+1911348,2025-09-14 Paris Saint-Germain-Lens,SecondHalf,71,13.0,Jonathan Gradit,Tackle,Successful,60.4,6.8,PSG,1
+1911348,2025-09-14 Paris Saint-Germain-Lens,SecondHalf,77,14.0,Samson Baidoo,Interception,Successful,43.4,31.9,PSG,39
+1911348,2025-09-14 Paris Saint-Germain-Lens,SecondHalf,78,7.0,Jonathan Gradit,Tackle,Successful,43.3,21.1,PSG,11
+1911348,2025-09-14 Paris Saint-Germain-Lens,SecondHalf,87,45.0,Rayan Fofana,Foul,Successful,58.7,23.8,PSG,32
+1911348,2025-09-14 Paris Saint-Germain-Lens,SecondHalf,88,16.0,Saud Abdulhamid,Tackle,Unsuccessful,68.4,29.5,PSG,2
+1911348,2025-09-14 Paris Saint-Germain-Lens,SecondHalf,90,12.0,Wesley Saïd,Foul,Unsuccessful,67.8,10.5,PSG,7
+1911348,2025-09-14 Paris Saint-Germain-Lens,SecondHalf,94,36.0,Jonathan Gradit,Foul,Unsuccessful,55.0,36.5,PSG,36
+1911351,2025-11-02 Lens-Lorient,FirstHalf,25,40.0,Adrien Thomasson,Foul,Successful,47.2,66.0,Lorient,70
+1911351,2025-11-02 Lens-Lorient,FirstHalf,29,12.0,Adrien Thomasson,Challenge,Unsuccessful,62.4,17.8,Lorient,11
+1911351,2025-11-02 Lens-Lorient,FirstHalf,29,14.0,Florian Thauvin,Challenge,Unsuccessful,64.3,19.3,Lorient,0
+1911351,2025-11-02 Lens-Lorient,FirstHalf,38,41.0,Mamadou Sangaré,Foul,Unsuccessful,82.2,34.8,Lorient,34
+1911351,2025-11-02 Lens-Lorient,FirstHalf,42,45.0,Odsonne Édouard,Foul,Unsuccessful,90.2,55.8,Lorient,5
+1911351,2025-11-02 Lens-Lorient,SecondHalf,48,30.0,Adrien Thomasson,Tackle,Successful,57.2,35.5,Lorient,29
+1911351,2025-11-02 Lens-Lorient,SecondHalf,55,53.0,Jonathan Gradit,Foul,Unsuccessful,59.4,26.0,Lorient,25
+1911351,2025-11-02 Lens-Lorient,SecondHalf,65,20.0,Andrija Bulatovic,Interception,Successful,69.8,72.3,Lorient,18
+1911351,2025-11-02 Lens-Lorient,SecondHalf,69,11.0,Andrija Bulatovic,Tackle,Successful,69.8,72.4,Lorient,17
+1911351,2025-11-02 Lens-Lorient,SecondHalf,73,58.0,Rayan Fofana,Foul,Unsuccessful,69.4,7.0,Lorient,14
+1911351,2025-11-02 Lens-Lorient,SecondHalf,80,0.0,Adrien Thomasson,Tackle,Unsuccessful,66.8,12.6,Lorient,21
+1911351,2025-11-02 Lens-Lorient,SecondHalf,82,2.0,Andrija Bulatovic,Tackle,Unsuccessful,40.2,14.4,Lorient,9
+1911351,2025-11-02 Lens-Lorient,SecondHalf,85,21.0,Andrija Bulatovic,Foul,Successful,63.4,73.2,Lorient,1
+1911360,2025-09-20 Lens-Lille,FirstHalf,1,57.0,Rayan Fofana,Foul,Successful,43.2,69.0,Lille,10
+1911360,2025-09-20 Lens-Lille,FirstHalf,7,37.0,Adrien Thomasson,Foul,Unsuccessful,40.4,82.8,Lille,22
+1911360,2025-09-20 Lens-Lille,FirstHalf,10,19.0,Rayan Fofana,Tackle,Successful,70.8,27.4,Lille,21
+1911360,2025-09-20 Lens-Lille,FirstHalf,11,36.0,Adrien Thomasson,Foul,Unsuccessful,54.0,90.2,Lille,2
+1911360,2025-09-20 Lens-Lille,FirstHalf,13,13.0,Mamadou Sangaré,Tackle,Successful,40.2,43.5,Lille,10
+1911360,2025-09-20 Lens-Lille,FirstHalf,24,52.0,Florian Thauvin,Foul,Successful,61.6,25.4,Lille,21
+1911360,2025-09-20 Lens-Lille,FirstHalf,32,22.0,Matthieu Udol,Foul,Unsuccessful,83.9,53.4,Lille,21
+1911360,2025-09-20 Lens-Lille,FirstHalf,35,12.0,Mamadou Sangaré,Foul,Successful,61.8,22.4,Lille,2
+1911360,2025-09-20 Lens-Lille,FirstHalf,37,31.0,Florian Thauvin,Foul,Unsuccessful,55.7,77.0,Lille,1
+1911360,2025-09-20 Lens-Lille,FirstHalf,39,5.0,Matthieu Udol,Interception,Successful,68.5,75.8,Lille,21
+1911360,2025-09-20 Lens-Lille,FirstHalf,39,56.0,Adrien Thomasson,Interception,Successful,56.6,89.4,Lille,1
+1911360,2025-09-20 Lens-Lille,FirstHalf,46,54.0,Ruben Aguilar,Challenge,Unsuccessful,65.3,14.9,Lille,14
+1911360,2025-09-20 Lens-Lille,FirstHalf,48,7.0,Matthieu Udol,Foul,Unsuccessful,84.4,88.0,Lille,2
+1911360,2025-09-20 Lens-Lille,SecondHalf,45,17.0,Ruben Aguilar,Tackle,Successful,78.1,9.1,Lille,23
+1911360,2025-09-20 Lens-Lille,SecondHalf,45,45.0,Mamadou Sangaré,Foul,Unsuccessful,55.4,40.9,Lille,0
+1911360,2025-09-20 Lens-Lille,SecondHalf,55,23.0,Rayan Fofana,Foul,Successful,76.2,16.0,Lille,37
+1911360,2025-09-20 Lens-Lille,SecondHalf,59,32.0,Malang Sarr,Foul,Unsuccessful,43.6,96.0,Lille,13
+1911360,2025-09-20 Lens-Lille,SecondHalf,67,19.0,Mamadou Sangaré,Foul,Unsuccessful,86.8,36.7,Lille,36
+1911360,2025-09-20 Lens-Lille,SecondHalf,69,11.0,Mamadou Sangaré,Foul,Successful,66.5,34.6,Lille,5
+1911360,2025-09-20 Lens-Lille,SecondHalf,70,13.0,Jonathan Gradit,Foul,Unsuccessful,53.0,5.0,Lille,4
+1911360,2025-09-20 Lens-Lille,SecondHalf,81,8.0,Jonathan Gradit,Interception,Successful,45.0,47.6,Lille,28
+1911360,2025-09-20 Lens-Lille,SecondHalf,81,14.0,Jonathan Gradit,Foul,Unsuccessful,44.2,25.6,Lille,0
+1911360,2025-09-20 Lens-Lille,SecondHalf,91,33.0,Adrien Thomasson,Foul,Unsuccessful,44.7,41.0,Lille,27
+1911379,2025-11-08 Monaco-Lens,FirstHalf,0,12.0,Odsonne Édouard,Tackle,Unsuccessful,54.8,29.7,Monaco,3
+1911379,2025-11-08 Monaco-Lens,FirstHalf,0,15.0,Odsonne Édouard,Foul,Unsuccessful,60.6,53.2,Monaco,0
+1911379,2025-11-08 Monaco-Lens,FirstHalf,1,31.0,Mamadou Sangaré,Tackle,Successful,55.9,34.1,Monaco,5
+1911379,2025-11-08 Monaco-Lens,FirstHalf,3,21.0,Adrien Thomasson,Foul,Successful,57.4,74.1,Monaco,5
+1911379,2025-11-08 Monaco-Lens,FirstHalf,7,51.0,Florian Thauvin,Foul,Successful,65.1,16.4,Monaco,7
+1911379,2025-11-08 Monaco-Lens,FirstHalf,10,28.0,Wesley Saïd,Foul,Unsuccessful,68.6,97.4,Monaco,8
+1911379,2025-11-08 Monaco-Lens,FirstHalf,14,40.0,Jonathan Gradit,Interception,Successful,59.7,50.1,Monaco,19
+1911379,2025-11-08 Monaco-Lens,FirstHalf,22,9.0,Jonathan Gradit,Interception,Successful,43.6,16.4,Monaco,16
+1911379,2025-11-08 Monaco-Lens,FirstHalf,22,13.0,Odsonne Édouard,Foul,Unsuccessful,71.2,34.2,Monaco,0
+1911379,2025-11-08 Monaco-Lens,FirstHalf,22,54.0,Matthieu Udol,Tackle,Unsuccessful,50.8,64.6,Monaco,7
+1911379,2025-11-08 Monaco-Lens,FirstHalf,22,56.0,Adrien Thomasson,Tackle,Successful,48.7,68.0,Monaco,0
+1911379,2025-11-08 Monaco-Lens,FirstHalf,23,0.0,Malang Sarr,Interception,Successful,47.3,92.7,Monaco,0
+1911379,2025-11-08 Monaco-Lens,FirstHalf,24,2.0,Adrien Thomasson,Foul,Unsuccessful,41.0,76.0,Monaco,4
+1911379,2025-11-08 Monaco-Lens,FirstHalf,42,29.0,Adrien Thomasson,Challenge,Unsuccessful,40.8,30.5,Monaco,35
+1911379,2025-11-08 Monaco-Lens,FirstHalf,50,11.0,Adrien Thomasson,Foul,Successful,40.6,73.8,Monaco,26
+1911379,2025-11-08 Monaco-Lens,SecondHalf,45,50.0,Florian Thauvin,Tackle,Unsuccessful,93.5,9.0,Monaco,7
+1911379,2025-11-08 Monaco-Lens,SecondHalf,47,32.0,Adrien Thomasson,Foul,Unsuccessful,56.4,28.4,Monaco,13
+1911379,2025-11-08 Monaco-Lens,SecondHalf,48,50.0,Ruben Aguilar,Challenge,Unsuccessful,63.0,14.4,Monaco,6
+1911379,2025-11-08 Monaco-Lens,SecondHalf,49,31.0,Ruben Aguilar,Foul,Successful,66.8,22.0,Monaco,9
+1911379,2025-11-08 Monaco-Lens,SecondHalf,50,34.0,Mamadou Sangaré,Tackle,Successful,70.7,33.8,Monaco,0
+1911379,2025-11-08 Monaco-Lens,SecondHalf,51,32.0,Ruben Aguilar,Foul,Successful,65.4,17.6,Monaco,0
+1911379,2025-11-08 Monaco-Lens,SecondHalf,56,48.0,Jonathan Gradit,Foul,Unsuccessful,65.6,34.2,Monaco,16
+1911379,2025-11-08 Monaco-Lens,SecondHalf,58,7.0,Mamadou Sangaré,Foul,Successful,69.0,19.0,Monaco,5
+1911379,2025-11-08 Monaco-Lens,SecondHalf,61,7.0,Adrien Thomasson,Challenge,Unsuccessful,58.0,82.2,Monaco,12
+1911379,2025-11-08 Monaco-Lens,SecondHalf,63,51.0,Adrien Thomasson,Foul,Successful,41.0,78.4,Monaco,0
+1911379,2025-11-08 Monaco-Lens,SecondHalf,65,43.0,Malang Sarr,Challenge,Unsuccessful,69.0,88.2,Monaco,4
+1911379,2025-11-08 Monaco-Lens,SecondHalf,69,14.0,Florian Thauvin,Challenge,Unsuccessful,61.7,26.1,Monaco,8
+1911379,2025-11-08 Monaco-Lens,SecondHalf,69,26.0,Matthieu Udol,Interception,Successful,46.2,77.5,Monaco,1
+1911379,2025-11-08 Monaco-Lens,SecondHalf,70,47.0,Matthieu Udol,Foul,Unsuccessful,41.0,91.3,Monaco,3
+1911379,2025-11-08 Monaco-Lens,SecondHalf,76,37.0,Andrija Bulatovic,Foul,Unsuccessful,43.6,26.4,Monaco,9
+1911379,2025-11-08 Monaco-Lens,SecondHalf,76,59.0,Rayan Fofana,Tackle,Successful,42.8,30.7,Monaco,3
+1911379,2025-11-08 Monaco-Lens,SecondHalf,78,20.0,Andrija Bulatovic,Challenge,Unsuccessful,70.2,18.5,Monaco,4
+1911379,2025-11-08 Monaco-Lens,SecondHalf,78,25.0,Matthieu Udol,Foul,Unsuccessful,62.8,68.6,Monaco,1
+1911379,2025-11-08 Monaco-Lens,SecondHalf,81,2.0,Adrien Thomasson,Foul,Unsuccessful,80.7,13.2,Monaco,15
+1911379,2025-11-08 Monaco-Lens,SecondHalf,85,2.0,Anthony Bermont,Foul,Unsuccessful,42.7,25.5,Monaco,16
+1911379,2025-11-08 Monaco-Lens,SecondHalf,87,0.0,Matthieu Udol,Foul,Successful,91.6,86.7,Monaco,9
+1911379,2025-11-08 Monaco-Lens,SecondHalf,88,1.0,Rayan Fofana,Foul,Unsuccessful,78.5,76.4,Monaco,3
+1911379,2025-11-08 Monaco-Lens,SecondHalf,94,8.0,Florian Thauvin,Foul,Successful,72.8,9.8,Monaco,14
+1911389,2025-12-06 Nantes-Lens,FirstHalf,0,23.0,Malang Sarr,Challenge,Unsuccessful,43.7,83.7,Nantes,2
+1911389,2025-12-06 Nantes-Lens,FirstHalf,3,25.0,Odsonne Édouard,Foul,Unsuccessful,88.2,44.7,Nantes,9
+1911389,2025-12-06 Nantes-Lens,FirstHalf,9,51.0,Malang Sarr,Challenge,Unsuccessful,74.4,91.2,Nantes,15
+1911389,2025-12-06 Nantes-Lens,FirstHalf,10,25.0,Malang Sarr,Foul,Unsuccessful,51.0,77.6,Nantes,3
+1911389,2025-12-06 Nantes-Lens,FirstHalf,11,26.0,Andrija Bulatovic,Tackle,Successful,44.4,90.6,Nantes,3
+1911389,2025-12-06 Nantes-Lens,FirstHalf,12,20.0,Florian Thauvin,Challenge,Unsuccessful,72.8,90.8,Nantes,2
+1911389,2025-12-06 Nantes-Lens,FirstHalf,12,22.0,Mamadou Sangaré,Tackle,Successful,66.7,93.5,Nantes,0
+1911389,2025-12-06 Nantes-Lens,FirstHalf,13,14.0,Andrija Bulatovic,Challenge,Unsuccessful,60.3,28.0,Nantes,1
+1911389,2025-12-06 Nantes-Lens,FirstHalf,13,44.0,Wesley Saïd,Tackle,Unsuccessful,85.0,87.6,Nantes,9
+1911389,2025-12-06 Nantes-Lens,FirstHalf,18,32.0,Mamadou Sangaré,Tackle,Successful,68.6,81.8,Nantes,8
+1911389,2025-12-06 Nantes-Lens,FirstHalf,18,51.0,Wesley Saïd,Interception,Successful,72.4,91.2,Nantes,1
+1911389,2025-12-06 Nantes-Lens,FirstHalf,19,44.0,Ruben Aguilar,Interception,Successful,74.4,6.4,Nantes,0
+1911389,2025-12-06 Nantes-Lens,FirstHalf,39,56.0,Andrija Bulatovic,Tackle,Unsuccessful,69.8,77.0,Nantes,31
+1911389,2025-12-06 Nantes-Lens,FirstHalf,39,58.0,Andrija Bulatovic,Foul,Successful,63.8,71.4,Nantes,0
+1911389,2025-12-06 Nantes-Lens,FirstHalf,40,40.0,Samson Baidoo,Foul,Unsuccessful,84.2,46.8,Nantes,0
+1911389,2025-12-06 Nantes-Lens,FirstHalf,44,46.0,Florian Thauvin,Foul,Successful,65.8,30.7,Nantes,4
+1911389,2025-12-06 Nantes-Lens,FirstHalf,46,2.0,Ismaëlo Ganiou,Foul,Unsuccessful,93.4,50.6,Nantes,0
+1911389,2025-12-06 Nantes-Lens,FirstHalf,46,45.0,Ruben Aguilar,Interception,Successful,42.2,15.4,Nantes,2
+1911389,2025-12-06 Nantes-Lens,FirstHalf,49,2.0,Mamadou Sangaré,Tackle,Successful,80.6,92.6,Nantes,0
+1911389,2025-12-06 Nantes-Lens,SecondHalf,49,22.0,Andrija Bulatovic,Foul,Unsuccessful,84.8,16.0,Nantes,4
+1911389,2025-12-06 Nantes-Lens,SecondHalf,49,53.0,Malang Sarr,Tackle,Successful,46.3,85.9,Nantes,2
+1911389,2025-12-06 Nantes-Lens,SecondHalf,50,5.0,Matthieu Udol,Foul,Unsuccessful,96.0,92.1,Nantes,0
+1911389,2025-12-06 Nantes-Lens,SecondHalf,52,13.0,Ruben Aguilar,Tackle,Unsuccessful,68.8,27.2,Nantes,2
+1911389,2025-12-06 Nantes-Lens,SecondHalf,53,45.0,Samson Baidoo,Tackle,Unsuccessful,50.1,68.3,Nantes,4
+1911389,2025-12-06 Nantes-Lens,SecondHalf,61,52.0,Malang Sarr,Tackle,Unsuccessful,63.8,65.4,Nantes,6
+1911389,2025-12-06 Nantes-Lens,SecondHalf,64,48.0,Andrija Bulatovic,Foul,Successful,89.4,91.4,Nantes,10
+1911389,2025-12-06 Nantes-Lens,SecondHalf,67,23.0,Florian Thauvin,Foul,Unsuccessful,79.1,12.2,Nantes,0
+1911389,2025-12-06 Nantes-Lens,SecondHalf,71,41.0,Ismaëlo Ganiou,Tackle,Successful,66.8,16.0,Nantes,9
+1911389,2025-12-06 Nantes-Lens,SecondHalf,74,1.0,Ismaëlo Ganiou,Tackle,Successful,42.3,21.4,Nantes,3
+1911389,2025-12-06 Nantes-Lens,SecondHalf,87,51.0,Andrija Bulatovic,Tackle,Unsuccessful,59.6,33.0,Nantes,20
+1911389,2025-12-06 Nantes-Lens,SecondHalf,87,55.0,Andrija Bulatovic,Foul,Unsuccessful,65.2,14.7,Nantes,0
+1911389,2025-12-06 Nantes-Lens,SecondHalf,89,22.0,Rayan Fofana,Foul,Successful,50.9,29.6,Nantes,6
+1911389,2025-12-06 Nantes-Lens,SecondHalf,90,6.0,Mamadou Sangaré,Tackle,Successful,70.4,9.6,Nantes,3
+1911389,2025-12-06 Nantes-Lens,SecondHalf,92,17.0,Rayan Fofana,Foul,Unsuccessful,70.8,89.0,Nantes,19
+1911390,2025-11-22 Lens-Strasbourg,FirstHalf,1,53.0,Matthieu Udol,Foul,Successful,64.4,88.3,Strasbourg,21
+1911390,2025-11-22 Lens-Strasbourg,FirstHalf,9,59.0,Matthieu Udol,Tackle,Unsuccessful,45.8,89.6,Strasbourg,32
+1911390,2025-11-22 Lens-Strasbourg,FirstHalf,12,47.0,Odsonne Édouard,Challenge,Unsuccessful,52.6,42.8,Strasbourg,8
+1911390,2025-11-22 Lens-Strasbourg,FirstHalf,18,4.0,Odsonne Édouard,Interception,Successful,68.7,59.9,Strasbourg,36
+1911390,2025-11-22 Lens-Strasbourg,FirstHalf,19,17.0,Ruben Aguilar,Foul,Successful,40.1,9.3,Strasbourg,3
+1911390,2025-11-22 Lens-Strasbourg,FirstHalf,21,53.0,Ruben Aguilar,Tackle,Unsuccessful,65.3,62.4,Strasbourg,13
+1911390,2025-11-22 Lens-Strasbourg,FirstHalf,25,43.0,Adrien Thomasson,Foul,Unsuccessful,64.6,46.0,Strasbourg,17
+1911390,2025-11-22 Lens-Strasbourg,FirstHalf,27,27.0,Adrien Thomasson,Foul,Successful,58.2,83.4,Strasbourg,4
+1911390,2025-11-22 Lens-Strasbourg,FirstHalf,43,43.0,Ruben Aguilar,Tackle,Successful,55.0,2.8,Strasbourg,42
+1911390,2025-11-22 Lens-Strasbourg,FirstHalf,46,49.0,Mamadou Sangaré,Foul,Unsuccessful,67.4,27.2,Strasbourg,1
+1911390,2025-11-22 Lens-Strasbourg,SecondHalf,46,39.0,Malang Sarr,Interception,Successful,71.7,96.3,Strasbourg,12
+1911390,2025-11-22 Lens-Strasbourg,SecondHalf,46,46.0,Wesley Saïd,Tackle,Unsuccessful,85.6,87.6,Strasbourg,1
+1911390,2025-11-22 Lens-Strasbourg,SecondHalf,46,59.0,Ismaëlo Ganiou,Tackle,Successful,75.6,22.2,Strasbourg,0
+1911390,2025-11-22 Lens-Strasbourg,SecondHalf,52,0.0,Mamadou Sangaré,Challenge,Unsuccessful,46.0,33.4,Strasbourg,16
+1911390,2025-11-22 Lens-Strasbourg,SecondHalf,52,1.0,Florian Thauvin,Challenge,Unsuccessful,46.0,32.9,Strasbourg,0
+1911390,2025-11-22 Lens-Strasbourg,SecondHalf,52,56.0,Matthieu Udol,Interception,Successful,83.6,94.4,Strasbourg,3
+1911390,2025-11-22 Lens-Strasbourg,SecondHalf,57,39.0,Ruben Aguilar,Interception,Successful,51.7,18.0,Strasbourg,24
+1911390,2025-11-22 Lens-Strasbourg,SecondHalf,57,40.0,Ruben Aguilar,Challenge,Unsuccessful,50.6,21.0,Strasbourg,0
+1911390,2025-11-22 Lens-Strasbourg,SecondHalf,62,32.0,Mamadou Sangaré,Foul,Successful,55.0,27.8,Strasbourg,26
+1911390,2025-11-22 Lens-Strasbourg,SecondHalf,63,45.0,Malang Sarr,Foul,Unsuccessful,72.0,84.2,Strasbourg,1
+1911390,2025-11-22 Lens-Strasbourg,SecondHalf,64,29.0,Adrien Thomasson,Challenge,Unsuccessful,42.3,88.0,Strasbourg,1
+1911390,2025-11-22 Lens-Strasbourg,SecondHalf,67,23.0,Matthieu Udol,Foul,Successful,69.9,84.1,Strasbourg,12
+1911390,2025-11-22 Lens-Strasbourg,SecondHalf,70,9.0,Adrien Thomasson,Challenge,Unsuccessful,61.5,93.8,Strasbourg,7
+1911390,2025-11-22 Lens-Strasbourg,SecondHalf,71,57.0,Odsonne Édouard,Foul,Unsuccessful,45.1,55.3,Strasbourg,10
+1911390,2025-11-22 Lens-Strasbourg,SecondHalf,74,59.0,Adrien Thomasson,Tackle,Successful,64.2,50.2,Strasbourg,10
+1911390,2025-11-22 Lens-Strasbourg,SecondHalf,75,56.0,Adrien Thomasson,Tackle,Successful,65.1,44.8,Strasbourg,1
+1911390,2025-11-22 Lens-Strasbourg,SecondHalf,76,11.0,Adrien Thomasson,Tackle,Unsuccessful,69.9,43.2,Strasbourg,1
+1911390,2025-11-22 Lens-Strasbourg,SecondHalf,76,14.0,Morgan Guilavogui,Foul,Successful,64.4,30.0,Strasbourg,0
+1911390,2025-11-22 Lens-Strasbourg,SecondHalf,79,35.0,Ruben Aguilar,Foul,Unsuccessful,68.2,24.2,Strasbourg,1
+1911390,2025-11-22 Lens-Strasbourg,SecondHalf,82,52.0,Ruben Aguilar,Foul,Unsuccessful,59.7,11.9,Strasbourg,7
+1911390,2025-11-22 Lens-Strasbourg,SecondHalf,87,46.0,Mamadou Sangaré,Tackle,Successful,62.6,29.6,Strasbourg,25
+1911390,2025-11-22 Lens-Strasbourg,SecondHalf,92,13.0,Ruben Aguilar,Interception,Successful,90.7,8.9,Strasbourg,7
+1911390,2025-11-22 Lens-Strasbourg,SecondHalf,94,18.0,Florian Sotoca,Challenge,Unsuccessful,84.0,18.4,Strasbourg,0
+1911390,2025-11-22 Lens-Strasbourg,SecondHalf,94,20.0,Morgan Guilavogui,Foul,Unsuccessful,83.2,19.2,Strasbourg,0
+1911402,2025-12-14 Lens-Nice,FirstHalf,0,24.0,Odsonne Édouard,Challenge,Unsuccessful,82.2,17.8,Nice,5
+1911402,2025-12-14 Lens-Nice,FirstHalf,6,24.0,Ruben Aguilar,Tackle,Successful,70.0,5.0,Nice,38
+1911402,2025-12-14 Lens-Nice,FirstHalf,6,43.0,Samson Baidoo,Interception,Successful,55.3,16.8,Nice,0
+1911402,2025-12-14 Lens-Nice,FirstHalf,6,56.0,Adrien Thomasson,Challenge,Unsuccessful,54.4,53.6,Nice,1
+1911402,2025-12-14 Lens-Nice,FirstHalf,6,59.0,Mamadou Sangaré,Tackle,Successful,58.0,45.1,Nice,0
+1911402,2025-12-14 Lens-Nice,FirstHalf,7,11.0,Matthieu Udol,Foul,Unsuccessful,59.7,42.6,Nice,1
+1911402,2025-12-14 Lens-Nice,FirstHalf,9,48.0,Mamadou Sangaré,Foul,Successful,43.6,93.2,Nice,12
+1911402,2025-12-14 Lens-Nice,FirstHalf,16,55.0,Odsonne Édouard,Foul,Unsuccessful,43.9,65.0,Nice,15
+1911402,2025-12-14 Lens-Nice,FirstHalf,17,41.0,Malang Sarr,Foul,Unsuccessful,43.5,70.6,Nice,10
+1911402,2025-12-14 Lens-Nice,FirstHalf,19,31.0,Odsonne Édouard,Foul,Successful,65.8,69.6,Nice,13
+1911402,2025-12-14 Lens-Nice,FirstHalf,21,20.0,Adrien Thomasson,Tackle,Successful,42.0,64.7,Nice,7
+1911402,2025-12-14 Lens-Nice,FirstHalf,26,43.0,Odsonne Édouard,Foul,Successful,73.1,95.8,Nice,23
+1911402,2025-12-14 Lens-Nice,FirstHalf,29,9.0,Samson Baidoo,Tackle,Unsuccessful,66.7,68.1,Nice,6
+1911402,2025-12-14 Lens-Nice,FirstHalf,29,11.0,Samson Baidoo,Foul,Unsuccessful,62.0,64.5,Nice,0
+1911402,2025-12-14 Lens-Nice,FirstHalf,30,58.0,Malang Sarr,Interception,Successful,55.3,42.1,Nice,6
+1911402,2025-12-14 Lens-Nice,FirstHalf,32,7.0,Adrien Thomasson,Challenge,Unsuccessful,40.8,84.8,Nice,3
+1911402,2025-12-14 Lens-Nice,FirstHalf,36,39.0,Adrien Thomasson,Foul,Unsuccessful,60.6,52.7,Nice,40
+1911402,2025-12-14 Lens-Nice,FirstHalf,37,17.0,Florian Thauvin,Challenge,Unsuccessful,53.3,19.2,Nice,3
+1911402,2025-12-14 Lens-Nice,FirstHalf,39,38.0,Odsonne Édouard,Foul,Unsuccessful,92.8,53.8,Nice,6
+1911402,2025-12-14 Lens-Nice,FirstHalf,40,1.0,Adrien Thomasson,Challenge,Unsuccessful,70.4,65.8,Nice,2
+1911402,2025-12-14 Lens-Nice,FirstHalf,41,22.0,Odsonne Édouard,Foul,Successful,49.1,67.4,Nice,1
+1911402,2025-12-14 Lens-Nice,FirstHalf,44,19.0,Odsonne Édouard,Challenge,Unsuccessful,43.0,50.2,Nice,8
+1911402,2025-12-14 Lens-Nice,FirstHalf,44,25.0,Mamadou Sangaré,Foul,Successful,42.4,55.2,Nice,0
+1911402,2025-12-14 Lens-Nice,SecondHalf,45,13.0,Odsonne Édouard,Foul,Successful,58.2,21.6,Nice,2
+1911402,2025-12-14 Lens-Nice,SecondHalf,49,50.0,Odsonne Édouard,Foul,Unsuccessful,54.1,59.2,Nice,9
+1911402,2025-12-14 Lens-Nice,SecondHalf,59,27.0,Malang Sarr,Interception,Successful,46.9,82.4,Nice,37
+1911402,2025-12-14 Lens-Nice,SecondHalf,61,25.0,Mamadou Sangaré,Tackle,Unsuccessful,76.0,35.2,Nice,7
+1911402,2025-12-14 Lens-Nice,SecondHalf,62,19.0,Florian Thauvin,Foul,Successful,47.4,59.0,Nice,0
+1911402,2025-12-14 Lens-Nice,SecondHalf,63,26.0,Malang Sarr,Challenge,Unsuccessful,42.2,91.3,Nice,3
+1911402,2025-12-14 Lens-Nice,SecondHalf,65,3.0,Adrien Thomasson,Foul,Unsuccessful,72.8,41.2,Nice,10
+1911402,2025-12-14 Lens-Nice,SecondHalf,68,27.0,Malang Sarr,Tackle,Unsuccessful,72.4,81.6,Nice,17
+1911402,2025-12-14 Lens-Nice,SecondHalf,68,40.0,Adrien Thomasson,Foul,Unsuccessful,67.1,34.7,Nice,5
+1911402,2025-12-14 Lens-Nice,SecondHalf,69,51.0,Malang Sarr,Interception,Successful,57.6,96.3,Nice,2
+1911402,2025-12-14 Lens-Nice,SecondHalf,77,48.0,Morgan Guilavogui,Challenge,Unsuccessful,71.0,90.1,Nice,20
+1911402,2025-12-14 Lens-Nice,SecondHalf,80,38.0,Adrien Thomasson,Foul,Unsuccessful,56.4,80.0,Nice,4
+1911402,2025-12-14 Lens-Nice,SecondHalf,82,8.0,Ruben Aguilar,Foul,Unsuccessful,59.4,7.4,Nice,11
+1911402,2025-12-14 Lens-Nice,SecondHalf,82,46.0,Mamadou Sangaré,Foul,Successful,75.6,47.6,Nice,5
+1911402,2025-12-14 Lens-Nice,SecondHalf,84,25.0,Florian Sotoca,Foul,Unsuccessful,85.1,15.0,Nice,0
+1911402,2025-12-14 Lens-Nice,SecondHalf,86,13.0,Malang Sarr,Interception,Successful,67.3,52.8,Nice,10
+1911402,2025-12-14 Lens-Nice,SecondHalf,88,13.0,Florian Sotoca,Interception,Successful,71.7,3.6,Nice,9
+1911402,2025-12-14 Lens-Nice,SecondHalf,90,5.0,Morgan Guilavogui,Foul,Unsuccessful,67.8,65.0,Nice,5
+1911402,2025-12-14 Lens-Nice,SecondHalf,90,36.0,Rayan Fofana,Tackle,Successful,68.2,19.8,Nice,5
+1911402,2025-12-14 Lens-Nice,SecondHalf,90,43.0,Samson Baidoo,Foul,Unsuccessful,59.2,24.1,Nice,0
+1911402,2025-12-14 Lens-Nice,SecondHalf,91,21.0,Rayan Fofana,Tackle,Unsuccessful,50.0,70.2,Nice,4
+1911402,2025-12-14 Lens-Nice,SecondHalf,93,6.0,Morgan Guilavogui,Tackle,Unsuccessful,61.4,90.9,Nice,5
+1911402,2025-12-14 Lens-Nice,SecondHalf,93,47.0,Morgan Guilavogui,Foul,Unsuccessful,93.5,93.8,Nice,1
+1911403,2025-11-30 Angers-Lens,FirstHalf,3,34.0,Ruben Aguilar,Interception,Successful,57.0,3.3,Angers,22
+1911403,2025-11-30 Angers-Lens,FirstHalf,7,20.0,Mamadou Sangaré,Tackle,Successful,71.0,60.0,Angers,2
+1911403,2025-11-30 Angers-Lens,FirstHalf,12,4.0,Odsonne Édouard,Foul,Unsuccessful,82.6,65.4,Angers,22
+1911403,2025-11-30 Angers-Lens,FirstHalf,12,23.0,Mamadou Sangaré,Challenge,Unsuccessful,67.7,45.5,Angers,2
+1911403,2025-11-30 Angers-Lens,FirstHalf,16,21.0,Malang Sarr,Interception,Successful,41.4,73.6,Angers,2
+1911403,2025-11-30 Angers-Lens,FirstHalf,17,0.0,Adrien Thomasson,Challenge,Unsuccessful,68.8,27.6,Angers,1
+1911403,2025-11-30 Angers-Lens,FirstHalf,24,46.0,Ismaëlo Ganiou,Interception,Successful,63.7,26.4,Angers,54
+1911403,2025-11-30 Angers-Lens,FirstHalf,28,7.0,Mamadou Sangaré,Foul,Unsuccessful,44.6,72.1,Angers,11
+1911403,2025-11-30 Angers-Lens,FirstHalf,29,12.0,Adrien Thomasson,Foul,Unsuccessful,90.8,24.0,Angers,4
+1911403,2025-11-30 Angers-Lens,FirstHalf,29,54.0,Matthieu Udol,Interception,Successful,54.3,41.3,Angers,0
+1911403,2025-11-30 Angers-Lens,FirstHalf,30,58.0,Ismaëlo Ganiou,Interception,Successful,56.8,22.5,Angers,13
+1911403,2025-11-30 Angers-Lens,FirstHalf,36,42.0,Ruben Aguilar,Interception,Successful,52.3,9.0,Angers,5
+1911403,2025-11-30 Angers-Lens,FirstHalf,36,49.0,Ruben Aguilar,Foul,Unsuccessful,87.5,19.1,Angers,0
+1911403,2025-11-30 Angers-Lens,FirstHalf,41,1.0,Samson Baidoo,Tackle,Successful,63.7,51.4,Angers,18
+1911403,2025-11-30 Angers-Lens,FirstHalf,41,18.0,Adrien Thomasson,Challenge,Unsuccessful,56.1,29.2,Angers,1
+1911403,2025-11-30 Angers-Lens,FirstHalf,42,8.0,Mamadou Sangaré,Tackle,Successful,69.1,27.2,Angers,0
+1911403,2025-11-30 Angers-Lens,FirstHalf,44,3.0,Malang Sarr,Foul,Unsuccessful,96.3,38.1,Angers,1
+1911403,2025-11-30 Angers-Lens,SecondHalf,46,52.0,Florian Thauvin,Interception,Successful,72.5,3.0,Angers,12
+1911403,2025-11-30 Angers-Lens,SecondHalf,47,34.0,Ruben Aguilar,Foul,Unsuccessful,53.4,23.0,Angers,3
+1911403,2025-11-30 Angers-Lens,SecondHalf,57,2.0,Ruben Aguilar,Tackle,Unsuccessful,72.4,10.8,Angers,19
+1911403,2025-11-30 Angers-Lens,SecondHalf,57,4.0,Ruben Aguilar,Tackle,Unsuccessful,72.4,9.8,Angers,0
+1911403,2025-11-30 Angers-Lens,SecondHalf,57,8.0,Ismaëlo Ganiou,Tackle,Successful,62.8,4.0,Angers,2
+1911403,2025-11-30 Angers-Lens,SecondHalf,58,0.0,Odsonne Édouard,Tackle,Successful,74.5,29.2,Angers,0
+1911403,2025-11-30 Angers-Lens,SecondHalf,58,40.0,Malang Sarr,Interception,Successful,55.8,88.8,Angers,10
+1911403,2025-11-30 Angers-Lens,SecondHalf,63,15.0,Ruben Aguilar,Interception,Successful,68.8,21.1,Angers,9
+1911403,2025-11-30 Angers-Lens,SecondHalf,65,9.0,Mamadou Sangaré,Interception,Successful,50.9,40.6,Angers,5
+1911403,2025-11-30 Angers-Lens,SecondHalf,67,0.0,Wesley Saïd,Foul,Unsuccessful,56.1,5.1,Angers,6
+1911403,2025-11-30 Angers-Lens,SecondHalf,71,1.0,Ismaëlo Ganiou,Foul,Unsuccessful,55.9,9.1,Angers,21
+1911403,2025-11-30 Angers-Lens,SecondHalf,71,24.0,Matthieu Udol,Interception,Successful,67.9,87.1,Angers,3
+1911403,2025-11-30 Angers-Lens,SecondHalf,71,37.0,Mamadou Sangaré,Foul,Successful,69.2,88.4,Angers,1
+1911403,2025-11-30 Angers-Lens,SecondHalf,72,36.0,Florian Thauvin,Interception,Successful,72.2,2.8,Angers,1
+1911403,2025-11-30 Angers-Lens,SecondHalf,72,44.0,Ruben Aguilar,Interception,Successful,70.0,5.7,Angers,1
+1911403,2025-11-30 Angers-Lens,SecondHalf,74,55.0,Matthieu Udol,Challenge,Unsuccessful,70.4,87.8,Angers,12
+1911403,2025-11-30 Angers-Lens,SecondHalf,77,54.0,Florian Sotoca,Foul,Unsuccessful,67.5,22.6,Angers,4
+1911403,2025-11-30 Angers-Lens,SecondHalf,78,7.0,Mamadou Sangaré,Tackle,Successful,40.8,75.4,Angers,3
+1911403,2025-11-30 Angers-Lens,SecondHalf,79,1.0,Matthieu Udol,Foul,Successful,67.6,88.2,Angers,0
+1911403,2025-11-30 Angers-Lens,SecondHalf,80,15.0,Mamadou Sangaré,Interception,Successful,54.5,5.2,Angers,2
+1911403,2025-11-30 Angers-Lens,SecondHalf,81,3.0,Malang Sarr,Foul,Unsuccessful,60.7,80.4,Angers,1
+1911403,2025-11-30 Angers-Lens,SecondHalf,81,56.0,Abdallah Sima,Tackle,Unsuccessful,66.7,74.8,Angers,5
+1911403,2025-11-30 Angers-Lens,SecondHalf,82,58.0,Adrien Thomasson,Challenge,Unsuccessful,65.9,67.0,Angers,4
+1911403,2025-11-30 Angers-Lens,SecondHalf,83,2.0,Matthieu Udol,Interception,Successful,43.5,91.0,Angers,0
+1911403,2025-11-30 Angers-Lens,SecondHalf,83,11.0,Adrien Thomasson,Foul,Unsuccessful,73.1,66.2,Angers,0
+1911403,2025-11-30 Angers-Lens,SecondHalf,93,24.0,Ismaëlo Ganiou,Tackle,Unsuccessful,54.8,13.4,Angers,14
+1911403,2025-11-30 Angers-Lens,SecondHalf,93,27.0,Saud Abdulhamid,Interception,Successful,42.2,3.1,Angers,0
+1911425,2026-01-02 Toulouse-Lens,FirstHalf,6,38.0,Malang Sarr,Tackle,Successful,41.2,65.0,Toulouse,30
+1911425,2026-01-02 Toulouse-Lens,FirstHalf,9,27.0,Matthieu Udol,Foul,Successful,45.0,74.5,Toulouse,1
+1911425,2026-01-02 Toulouse-Lens,FirstHalf,9,49.0,Adrien Thomasson,Challenge,Unsuccessful,64.6,13.3,Toulouse,1
+1911425,2026-01-02 Toulouse-Lens,FirstHalf,12,16.0,Ismaëlo Ganiou,Tackle,Successful,64.6,54.4,Toulouse,8
+1911425,2026-01-02 Toulouse-Lens,FirstHalf,12,41.0,Malang Sarr,Interception,Successful,51.0,73.5,Toulouse,6
+1911425,2026-01-02 Toulouse-Lens,FirstHalf,13,19.0,Andrija Bulatovic,Foul,Successful,50.2,58.2,Toulouse,1
+1911425,2026-01-02 Toulouse-Lens,FirstHalf,15,28.0,Andrija Bulatovic,Foul,Successful,59.0,91.0,Toulouse,3
+1911425,2026-01-02 Toulouse-Lens,FirstHalf,19,18.0,Saud Abdulhamid,Challenge,Unsuccessful,42.0,12.2,Toulouse,9
+1911425,2026-01-02 Toulouse-Lens,FirstHalf,20,26.0,Malang Sarr,Interception,Successful,47.3,73.0,Toulouse,1
+1911425,2026-01-02 Toulouse-Lens,FirstHalf,21,58.0,Adrien Thomasson,Foul,Unsuccessful,89.1,7.2,Toulouse,0
+1911425,2026-01-02 Toulouse-Lens,FirstHalf,22,52.0,Odsonne Édouard,Foul,Successful,44.4,50.8,Toulouse,0
+1911425,2026-01-02 Toulouse-Lens,FirstHalf,30,44.0,Andrija Bulatovic,Tackle,Unsuccessful,64.7,26.6,Toulouse,1
+1911425,2026-01-02 Toulouse-Lens,FirstHalf,30,47.0,Adrien Thomasson,Foul,Unsuccessful,65.2,31.9,Toulouse,0
+1911425,2026-01-02 Toulouse-Lens,FirstHalf,32,9.0,Matthieu Udol,Tackle,Successful,45.7,81.8,Toulouse,6
+1911425,2026-01-02 Toulouse-Lens,FirstHalf,32,16.0,Adrien Thomasson,Foul,Successful,56.0,70.2,Toulouse,0
+1911425,2026-01-02 Toulouse-Lens,FirstHalf,34,42.0,Malang Sarr,Foul,Unsuccessful,85.8,51.4,Toulouse,0
+1911425,2026-01-02 Toulouse-Lens,FirstHalf,39,11.0,Andrija Bulatovic,Tackle,Successful,67.8,72.2,Toulouse,11
+1911425,2026-01-02 Toulouse-Lens,FirstHalf,39,38.0,Andrija Bulatovic,Foul,Unsuccessful,92.7,84.8,Toulouse,0
+1911425,2026-01-02 Toulouse-Lens,FirstHalf,40,42.0,Wesley Saïd,Foul,Successful,78.4,62.3,Toulouse,0
+1911425,2026-01-02 Toulouse-Lens,SecondHalf,45,33.0,Rayan Fofana,Challenge,Unsuccessful,66.9,38.8,Toulouse,9
+1911425,2026-01-02 Toulouse-Lens,SecondHalf,45,37.0,Adrien Thomasson,Foul,Unsuccessful,68.2,40.2,Toulouse,0
+1911425,2026-01-02 Toulouse-Lens,SecondHalf,47,32.0,Matthieu Udol,Tackle,Successful,71.4,88.8,Toulouse,0
+1911425,2026-01-02 Toulouse-Lens,SecondHalf,48,36.0,Samson Baidoo,Foul,Unsuccessful,93.6,51.0,Toulouse,0
+1911425,2026-01-02 Toulouse-Lens,SecondHalf,49,22.0,Florian Thauvin,Foul,Unsuccessful,87.2,35.2,Toulouse,0
+1911425,2026-01-02 Toulouse-Lens,SecondHalf,61,11.0,Malang Sarr,Interception,Successful,40.6,80.6,Toulouse,14
+1911425,2026-01-02 Toulouse-Lens,SecondHalf,61,23.0,Adrien Thomasson,Tackle,Successful,53.3,36.8,Toulouse,0
+1911425,2026-01-02 Toulouse-Lens,SecondHalf,61,42.0,Andrija Bulatovic,Foul,Unsuccessful,68.4,32.1,Toulouse,2
+1911425,2026-01-02 Toulouse-Lens,SecondHalf,64,2.0,Samson Baidoo,Tackle,Successful,56.0,5.8,Toulouse,3
+1911425,2026-01-02 Toulouse-Lens,SecondHalf,66,22.0,Malang Sarr,Foul,Unsuccessful,41.1,77.6,Toulouse,9
+1911425,2026-01-02 Toulouse-Lens,SecondHalf,68,29.0,Rayan Fofana,Foul,Unsuccessful,84.2,7.4,Toulouse,1
+1911425,2026-01-02 Toulouse-Lens,SecondHalf,69,2.0,Wesley Saïd,Foul,Successful,41.7,32.8,Toulouse,2
+1911425,2026-01-02 Toulouse-Lens,SecondHalf,69,25.0,Samson Baidoo,Interception,Successful,54.3,45.7,Toulouse,0
+1911425,2026-01-02 Toulouse-Lens,SecondHalf,70,58.0,Malang Sarr,Interception,Successful,68.5,94.2,Toulouse,10
+1911425,2026-01-02 Toulouse-Lens,SecondHalf,74,57.0,Morgan Guilavogui,Challenge,Unsuccessful,93.8,18.7,Toulouse,9
+1911425,2026-01-02 Toulouse-Lens,SecondHalf,75,2.0,Ismaëlo Ganiou,Tackle,Successful,77.0,7.2,Toulouse,0
+1911425,2026-01-02 Toulouse-Lens,SecondHalf,77,4.0,Rayan Fofana,Foul,Unsuccessful,49.2,41.3,Toulouse,0
+1911425,2026-01-02 Toulouse-Lens,SecondHalf,78,20.0,Adrien Thomasson,Foul,Unsuccessful,74.2,22.4,Toulouse,2
+1911425,2026-01-02 Toulouse-Lens,SecondHalf,78,55.0,Rayan Fofana,Foul,Successful,47.3,74.8,Toulouse,6
+1911425,2026-01-02 Toulouse-Lens,SecondHalf,79,50.0,Adrien Thomasson,Challenge,Unsuccessful,42.8,75.2,Toulouse,1
+1911425,2026-01-02 Toulouse-Lens,SecondHalf,79,50.0,Wesley Saïd,Challenge,Unsuccessful,41.2,78.2,Toulouse,0
+1911425,2026-01-02 Toulouse-Lens,SecondHalf,81,36.0,Saud Abdulhamid,Foul,Successful,84.8,3.5,Toulouse,4
+1911425,2026-01-02 Toulouse-Lens,SecondHalf,84,21.0,Adrien Thomasson,Tackle,Successful,75.1,13.8,Toulouse,4
+1911425,2026-01-02 Toulouse-Lens,SecondHalf,87,9.0,Andrija Bulatovic,Foul,Unsuccessful,63.2,29.0,Toulouse,2
+1911425,2026-01-02 Toulouse-Lens,SecondHalf,88,54.0,Andrija Bulatovic,Foul,Unsuccessful,86.8,38.8,Toulouse,8
+1911425,2026-01-02 Toulouse-Lens,SecondHalf,91,48.0,Florian Sotoca,Foul,Successful,61.4,59.6,Toulouse,0
+1911425,2026-01-02 Toulouse-Lens,SecondHalf,92,9.0,Florian Sotoca,Foul,Successful,68.4,30.6,Toulouse,0
+1911425,2026-01-02 Toulouse-Lens,SecondHalf,93,40.0,Rayan Fofana,Foul,Successful,57.6,67.9,Toulouse,0
+1911425,2026-01-02 Toulouse-Lens,SecondHalf,94,12.0,Anthony Bermont,Foul,Unsuccessful,69.6,31.2,Toulouse,1
+1911427,2026-01-17 Lens-Auxerre,FirstHalf,2,5.0,Andrija Bulatovic,Challenge,Unsuccessful,64.7,73.8,Auxerre,5
+1911427,2026-01-17 Lens-Auxerre,FirstHalf,2,53.0,Matthieu Udol,Interception,Successful,65.6,95.0,Auxerre,6
+1911427,2026-01-17 Lens-Auxerre,FirstHalf,5,7.0,Rayan Fofana,Foul,Successful,67.0,17.8,Auxerre,9
+1911427,2026-01-17 Lens-Auxerre,FirstHalf,9,3.0,Rayan Fofana,Foul,Successful,58.2,17.9,Auxerre,5
+1911427,2026-01-17 Lens-Auxerre,FirstHalf,9,21.0,Malang Sarr,Tackle,Unsuccessful,62.0,97.5,Auxerre,0
+1911427,2026-01-17 Lens-Auxerre,FirstHalf,9,32.0,Wesley Saïd,Tackle,Successful,77.2,92.4,Auxerre,3
+1911427,2026-01-17 Lens-Auxerre,FirstHalf,13,21.0,Adrien Thomasson,Foul,Unsuccessful,50.1,27.3,Auxerre,1
+1911427,2026-01-17 Lens-Auxerre,FirstHalf,15,8.0,Ismaëlo Ganiou,Interception,Successful,63.7,41.9,Auxerre,5
+1911427,2026-01-17 Lens-Auxerre,FirstHalf,15,20.0,Samson Baidoo,Challenge,Unsuccessful,67.4,52.8,Auxerre,0
+1911427,2026-01-17 Lens-Auxerre,FirstHalf,17,11.0,Wesley Saïd,Foul,Unsuccessful,53.2,95.6,Auxerre,4
+1911427,2026-01-17 Lens-Auxerre,FirstHalf,19,2.0,Saud Abdulhamid,Foul,Unsuccessful,46.2,12.4,Auxerre,10
+1911427,2026-01-17 Lens-Auxerre,FirstHalf,20,24.0,,Foul,Successful,44.4,37.8,Auxerre,14
+1911427,2026-01-17 Lens-Auxerre,FirstHalf,23,44.0,Rayan Fofana,Foul,Successful,43.0,48.0,Auxerre,9
+1911427,2026-01-17 Lens-Auxerre,FirstHalf,29,0.0,Andrija Bulatovic,Foul,Unsuccessful,50.4,29.0,Auxerre,4
+1911427,2026-01-17 Lens-Auxerre,FirstHalf,29,26.0,Wesley Saïd,Tackle,Successful,66.6,95.4,Auxerre,4
+1911427,2026-01-17 Lens-Auxerre,FirstHalf,30,46.0,Rayan Fofana,Foul,Successful,58.2,19.6,Auxerre,8
+1911427,2026-01-17 Lens-Auxerre,FirstHalf,32,48.0,Adrien Thomasson,Tackle,Successful,55.6,47.4,Auxerre,1
+1911427,2026-01-17 Lens-Auxerre,FirstHalf,39,9.0,Florian Thauvin,Interception,Successful,64.9,46.0,Auxerre,29
+1911427,2026-01-17 Lens-Auxerre,FirstHalf,39,12.0,Ismaëlo Ganiou,Foul,Unsuccessful,61.9,50.3,Auxerre,0
+1911427,2026-01-17 Lens-Auxerre,FirstHalf,42,59.0,Rayan Fofana,Foul,Unsuccessful,54.2,67.3,Auxerre,22
+1911427,2026-01-17 Lens-Auxerre,FirstHalf,44,52.0,Saud Abdulhamid,Foul,Unsuccessful,41.0,21.4,Auxerre,8
+1911427,2026-01-17 Lens-Auxerre,SecondHalf,49,0.0,Matthieu Udol,Foul,Successful,42.6,89.4,Auxerre,13
+1911427,2026-01-17 Lens-Auxerre,SecondHalf,50,11.0,Rayan Fofana,Foul,Successful,70.7,57.5,Auxerre,2
+1911427,2026-01-17 Lens-Auxerre,SecondHalf,51,58.0,Florian Thauvin,Foul,Unsuccessful,44.8,70.2,Auxerre,0
+1911427,2026-01-17 Lens-Auxerre,SecondHalf,53,27.0,Rayan Fofana,Challenge,Unsuccessful,47.0,55.4,Auxerre,6
+1911427,2026-01-17 Lens-Auxerre,SecondHalf,53,28.0,Adrien Thomasson,Challenge,Unsuccessful,44.6,57.6,Auxerre,0
+1911427,2026-01-17 Lens-Auxerre,SecondHalf,55,18.0,Saud Abdulhamid,Tackle,Successful,43.8,7.4,Auxerre,1
+1911427,2026-01-17 Lens-Auxerre,SecondHalf,55,28.0,Rayan Fofana,Foul,Successful,70.2,19.8,Auxerre,0
+1911427,2026-01-17 Lens-Auxerre,SecondHalf,56,55.0,Mamadou Sangaré,Foul,Successful,54.1,55.9,Auxerre,1
+1911427,2026-01-17 Lens-Auxerre,SecondHalf,57,31.0,Samson Baidoo,Interception,Successful,52.3,10.3,Auxerre,3
+1911427,2026-01-17 Lens-Auxerre,SecondHalf,58,49.0,Mamadou Sangaré,Interception,Successful,93.4,19.5,Auxerre,4
+1911427,2026-01-17 Lens-Auxerre,SecondHalf,59,17.0,Wesley Saïd,Tackle,Successful,76.6,89.2,Auxerre,2
+1911427,2026-01-17 Lens-Auxerre,SecondHalf,59,19.0,Wesley Saïd,Foul,Successful,76.4,89.6,Auxerre,0
+1911427,2026-01-17 Lens-Auxerre,SecondHalf,68,6.0,Andrija Bulatovic,Challenge,Unsuccessful,44.5,57.0,Auxerre,11
+1911427,2026-01-17 Lens-Auxerre,SecondHalf,70,54.0,Ismaëlo Ganiou,Foul,Successful,40.3,20.8,Auxerre,1
+1911427,2026-01-17 Lens-Auxerre,SecondHalf,72,13.0,Mamadou Sangaré,Interception,Successful,40.2,30.7,Auxerre,0
+1911427,2026-01-17 Lens-Auxerre,SecondHalf,73,8.0,Mamadou Sangaré,Foul,Unsuccessful,64.6,51.5,Auxerre,0
+1911427,2026-01-17 Lens-Auxerre,SecondHalf,75,3.0,Andrija Bulatovic,Foul,Unsuccessful,61.4,82.2,Auxerre,12
+1911427,2026-01-17 Lens-Auxerre,SecondHalf,76,29.0,Abdallah Sima,Foul,Unsuccessful,82.0,91.8,Auxerre,5
+1911427,2026-01-17 Lens-Auxerre,SecondHalf,79,57.0,Morgan Guilavogui,Foul,Unsuccessful,56.8,89.2,Auxerre,15
+1911427,2026-01-17 Lens-Auxerre,SecondHalf,81,25.0,Ruben Aguilar,Tackle,Unsuccessful,88.8,17.4,Auxerre,1
+1911427,2026-01-17 Lens-Auxerre,SecondHalf,82,43.0,Mamadou Sangaré,Tackle,Successful,45.8,28.9,Auxerre,1
+1911427,2026-01-17 Lens-Auxerre,SecondHalf,82,47.0,Mamadou Sangaré,Foul,Successful,48.6,29.4,Auxerre,0
+1911427,2026-01-17 Lens-Auxerre,SecondHalf,91,29.0,Andrija Bulatovic,Foul,Successful,55.4,16.3,Auxerre,31
+1911439,2026-01-24 Marseille-Lens,FirstHalf,5,24.0,Mamadou Sangaré,Challenge,Unsuccessful,56.0,31.4,Marseille,28
+1911439,2026-01-24 Marseille-Lens,FirstHalf,6,11.0,Saud Abdulhamid,Foul,Successful,46.0,16.8,Marseille,18
+1911439,2026-01-24 Marseille-Lens,FirstHalf,7,20.0,Adrien Thomasson,Tackle,Unsuccessful,45.8,81.8,Marseille,4
+1911439,2026-01-24 Marseille-Lens,FirstHalf,9,28.0,Mamadou Sangaré,Foul,Successful,44.6,69.0,Marseille,13
+1911439,2026-01-24 Marseille-Lens,FirstHalf,9,55.0,Wesley Saïd,Challenge,Unsuccessful,86.8,74.8,Marseille,1
+1911439,2026-01-24 Marseille-Lens,FirstHalf,10,3.0,Ruben Aguilar,Foul,Unsuccessful,79.0,72.1,Marseille,0
+1911439,2026-01-24 Marseille-Lens,FirstHalf,15,41.0,Mamadou Sangaré,Tackle,Successful,68.6,94.5,Marseille,21
+1911439,2026-01-24 Marseille-Lens,FirstHalf,15,46.0,Wesley Saïd,Foul,Unsuccessful,71.1,93.9,Marseille,0
+1911439,2026-01-24 Marseille-Lens,FirstHalf,17,29.0,Florian Thauvin,Foul,Successful,40.4,5.7,Marseille,13
+1911439,2026-01-24 Marseille-Lens,FirstHalf,17,53.0,Wesley Saïd,Foul,Successful,68.6,93.4,Marseille,0
+1911439,2026-01-24 Marseille-Lens,FirstHalf,18,9.0,Mamadou Sangaré,Foul,Successful,68.6,70.3,Marseille,0
+1911439,2026-01-24 Marseille-Lens,FirstHalf,19,25.0,Malang Sarr,Tackle,Successful,69.0,24.6,Marseille,0
+1911439,2026-01-24 Marseille-Lens,FirstHalf,22,21.0,Wesley Saïd,Foul,Unsuccessful,61.0,41.2,Marseille,15
+1911439,2026-01-24 Marseille-Lens,FirstHalf,26,56.0,Malang Sarr,Foul,Successful,57.2,53.7,Marseille,26
+1911439,2026-01-24 Marseille-Lens,FirstHalf,30,38.0,Ruben Aguilar,Interception,Successful,65.2,93.3,Marseille,12
+1911439,2026-01-24 Marseille-Lens,FirstHalf,36,10.0,Wesley Saïd,Foul,Unsuccessful,56.0,47.6,Marseille,35
+1911439,2026-01-24 Marseille-Lens,FirstHalf,38,46.0,Adrien Thomasson,Tackle,Unsuccessful,70.3,68.1,Marseille,6
+1911439,2026-01-24 Marseille-Lens,FirstHalf,39,37.0,Wesley Saïd,Foul,Successful,65.2,95.8,Marseille,14
+1911439,2026-01-24 Marseille-Lens,SecondHalf,45,14.0,Wesley Saïd,Tackle,Successful,82.6,76.6,Marseille,26
+1911439,2026-01-24 Marseille-Lens,SecondHalf,45,58.0,Malang Sarr,Tackle,Successful,58.8,35.6,Marseille,4
+1911439,2026-01-24 Marseille-Lens,SecondHalf,46,53.0,Mamadou Sangaré,Tackle,Unsuccessful,43.6,64.6,Marseille,1
+1911439,2026-01-24 Marseille-Lens,SecondHalf,48,54.0,Florian Thauvin,Foul,Unsuccessful,88.3,26.2,Marseille,20
+1911439,2026-01-24 Marseille-Lens,SecondHalf,49,24.0,Ruben Aguilar,Foul,Unsuccessful,59.9,93.4,Marseille,4
+1911439,2026-01-24 Marseille-Lens,SecondHalf,50,26.0,Florian Thauvin,Foul,Unsuccessful,45.9,15.1,Marseille,2
+1911439,2026-01-24 Marseille-Lens,SecondHalf,54,44.0,Mamadou Sangaré,Challenge,Unsuccessful,72.3,60.3,Marseille,23
+1911439,2026-01-24 Marseille-Lens,SecondHalf,55,44.0,Odsonne Édouard,Tackle,Unsuccessful,70.2,64.8,Marseille,7
+1911439,2026-01-24 Marseille-Lens,SecondHalf,55,45.0,Odsonne Édouard,Tackle,Unsuccessful,69.8,63.5,Marseille,0
+1911439,2026-01-24 Marseille-Lens,SecondHalf,62,51.0,Abdallah Sima,Tackle,Unsuccessful,72.2,90.2,Marseille,30
+1911439,2026-01-24 Marseille-Lens,SecondHalf,69,24.0,Florian Thauvin,Foul,Unsuccessful,43.5,85.5,Marseille,56
+1911439,2026-01-24 Marseille-Lens,SecondHalf,83,50.0,Florian Sotoca,Foul,Unsuccessful,70.8,59.2,Marseille,11
+1911439,2026-01-24 Marseille-Lens,SecondHalf,84,35.0,Mamadou Sangaré,Tackle,Successful,57.6,34.6,Marseille,12
+1911439,2026-01-24 Marseille-Lens,SecondHalf,85,51.0,Mamadou Sangaré,Interception,Successful,52.6,42.6,Marseille,9
+1911439,2026-01-24 Marseille-Lens,SecondHalf,88,39.0,Malang Sarr,Foul,Successful,52.4,69.0,Marseille,20
+1911439,2026-01-24 Marseille-Lens,SecondHalf,90,15.0,Saud Abdulhamid,Foul,Unsuccessful,61.4,10.4,Marseille,0
+1911439,2026-01-24 Marseille-Lens,SecondHalf,91,0.0,Abdallah Sima,Foul,Successful,46.4,56.0,Marseille,0
+1911439,2026-01-24 Marseille-Lens,SecondHalf,92,4.0,Andrija Bulatovic,Foul,Successful,61.8,15.2,Marseille,3
+1911445,2026-01-30 Lens-Le Havre,FirstHalf,3,1.0,Florian Thauvin,Foul,Successful,52.2,3.6,Le Havre,2
+1911445,2026-01-30 Lens-Le Havre,FirstHalf,3,45.0,Mamadou Sangaré,Interception,Successful,75.8,9.6,Le Havre,0
+1911445,2026-01-30 Lens-Le Havre,FirstHalf,5,53.0,Odsonne Édouard,Tackle,Unsuccessful,69.6,67.0,Le Havre,6
+1911445,2026-01-30 Lens-Le Havre,FirstHalf,5,54.0,Odsonne Édouard,Challenge,Unsuccessful,73.4,62.4,Le Havre,0
+1911445,2026-01-30 Lens-Le Havre,FirstHalf,8,31.0,Kyllian Antonio,Tackle,Successful,61.4,1.7,Le Havre,12
+1911445,2026-01-30 Lens-Le Havre,FirstHalf,8,48.0,Mamadou Sangaré,Interception,Successful,40.3,17.4,Le Havre,0
+1911445,2026-01-30 Lens-Le Havre,FirstHalf,9,5.0,Adrien Thomasson,Tackle,Unsuccessful,65.6,90.9,Le Havre,2
+1911445,2026-01-30 Lens-Le Havre,FirstHalf,9,7.0,Matthieu Udol,Tackle,Unsuccessful,66.8,90.6,Le Havre,0
+1911445,2026-01-30 Lens-Le Havre,FirstHalf,12,41.0,Wesley Saïd,Foul,Unsuccessful,95.9,50.0,Le Havre,2
+1911445,2026-01-30 Lens-Le Havre,FirstHalf,13,33.0,Kyllian Antonio,Tackle,Unsuccessful,62.7,55.8,Le Havre,2
+1911445,2026-01-30 Lens-Le Havre,FirstHalf,13,57.0,Mamadou Sangaré,Foul,Unsuccessful,68.3,8.2,Le Havre,2
+1911445,2026-01-30 Lens-Le Havre,FirstHalf,15,21.0,,Foul,Successful,94.2,82.4,Le Havre,6
+1911445,2026-01-30 Lens-Le Havre,FirstHalf,16,29.0,Mamadou Sangaré,Foul,Unsuccessful,69.4,29.6,Le Havre,0
+1911445,2026-01-30 Lens-Le Havre,FirstHalf,18,48.0,Malang Sarr,Interception,Successful,41.9,78.6,Le Havre,7
+1911445,2026-01-30 Lens-Le Havre,FirstHalf,21,29.0,Adrien Thomasson,Foul,Unsuccessful,57.8,45.6,Le Havre,25
+1911445,2026-01-30 Lens-Le Havre,FirstHalf,23,30.0,Ruben Aguilar,Foul,Unsuccessful,75.4,11.8,Le Havre,4
+1911445,2026-01-30 Lens-Le Havre,FirstHalf,24,44.0,Malang Sarr,Interception,Successful,74.4,78.1,Le Havre,3
+1911445,2026-01-30 Lens-Le Havre,FirstHalf,25,21.0,Odsonne Édouard,Foul,Successful,89.2,91.2,Le Havre,1
+1911445,2026-01-30 Lens-Le Havre,FirstHalf,26,15.0,Ismaëlo Ganiou,Foul,Unsuccessful,91.1,55.0,Le Havre,0
+1911445,2026-01-30 Lens-Le Havre,FirstHalf,26,32.0,Wesley Saïd,Challenge,Unsuccessful,75.2,80.1,Le Havre,2
+1911445,2026-01-30 Lens-Le Havre,FirstHalf,27,9.0,Malang Sarr,Interception,Successful,58.4,55.6,Le Havre,10
+1911445,2026-01-30 Lens-Le Havre,FirstHalf,27,12.0,Adrien Thomasson,Tackle,Unsuccessful,63.2,52.5,Le Havre,0
+1911445,2026-01-30 Lens-Le Havre,FirstHalf,28,49.0,Kyllian Antonio,Foul,Successful,62.6,18.8,Le Havre,4
+1911445,2026-01-30 Lens-Le Havre,FirstHalf,33,19.0,Florian Thauvin,Tackle,Unsuccessful,63.3,37.0,Le Havre,12
+1911445,2026-01-30 Lens-Le Havre,FirstHalf,33,25.0,Mamadou Sangaré,Tackle,Unsuccessful,64.8,28.9,Le Havre,0
+1911445,2026-01-30 Lens-Le Havre,FirstHalf,36,52.0,Mamadou Sangaré,Foul,Unsuccessful,67.1,34.6,Le Havre,11
+1911445,2026-01-30 Lens-Le Havre,FirstHalf,38,41.0,Wesley Saïd,Foul,Unsuccessful,94.2,69.8,Le Havre,2
+1911445,2026-01-30 Lens-Le Havre,FirstHalf,41,5.0,Ruben Aguilar,Tackle,Successful,65.0,10.6,Le Havre,6
+1911445,2026-01-30 Lens-Le Havre,FirstHalf,43,19.0,Mamadou Sangaré,Tackle,Unsuccessful,55.0,17.4,Le Havre,13
+1911445,2026-01-30 Lens-Le Havre,FirstHalf,43,23.0,Ruben Aguilar,Foul,Successful,53.0,20.6,Le Havre,0
+1911445,2026-01-30 Lens-Le Havre,SecondHalf,46,5.0,Florian Thauvin,Foul,Unsuccessful,90.6,9.8,Le Havre,10
+1911445,2026-01-30 Lens-Le Havre,SecondHalf,48,0.0,Kyllian Antonio,Interception,Successful,56.8,53.2,Le Havre,11
+1911445,2026-01-30 Lens-Le Havre,SecondHalf,48,1.0,Kyllian Antonio,Foul,Successful,61.4,50.8,Le Havre,0
+1911445,2026-01-30 Lens-Le Havre,SecondHalf,52,45.0,Ruben Aguilar,Challenge,Unsuccessful,67.1,35.2,Le Havre,13
+1911445,2026-01-30 Lens-Le Havre,SecondHalf,64,57.0,Matthieu Udol,Interception,Successful,56.8,80.5,Le Havre,34
+1911445,2026-01-30 Lens-Le Havre,SecondHalf,65,2.0,Adrien Thomasson,Interception,Successful,56.3,65.2,Le Havre,0
+1911445,2026-01-30 Lens-Le Havre,SecondHalf,65,28.0,Wesley Saïd,Foul,Unsuccessful,91.7,54.2,Le Havre,0
+1911445,2026-01-30 Lens-Le Havre,SecondHalf,69,59.0,Odsonne Édouard,Tackle,Successful,92.6,87.9,Le Havre,1
+1911445,2026-01-30 Lens-Le Havre,SecondHalf,71,27.0,Mamadou Sangaré,Tackle,Unsuccessful,63.4,25.5,Le Havre,8
+1911445,2026-01-30 Lens-Le Havre,SecondHalf,71,30.0,Adrien Thomasson,Challenge,Unsuccessful,57.9,31.4,Le Havre,1
+1911445,2026-01-30 Lens-Le Havre,SecondHalf,75,22.0,Florian Thauvin,Foul,Unsuccessful,43.3,25.3,Le Havre,10
+1911445,2026-01-30 Lens-Le Havre,SecondHalf,77,23.0,Florian Thauvin,Foul,Successful,69.0,47.1,Le Havre,5
+1911445,2026-01-30 Lens-Le Havre,SecondHalf,79,7.0,Ruben Aguilar,Tackle,Successful,64.6,4.1,Le Havre,8
+1911445,2026-01-30 Lens-Le Havre,SecondHalf,79,32.0,Adrien Thomasson,Foul,Unsuccessful,84.0,29.2,Le Havre,1
+1911445,2026-01-30 Lens-Le Havre,SecondHalf,84,0.0,Florian Thauvin,Challenge,Unsuccessful,65.0,76.5,Le Havre,6
+1911445,2026-01-30 Lens-Le Havre,SecondHalf,84,39.0,Mamadou Sangaré,Interception,Successful,51.1,50.8,Le Havre,2
+1911445,2026-01-30 Lens-Le Havre,SecondHalf,84,49.0,Wesley Saïd,Foul,Unsuccessful,47.2,53.8,Le Havre,2
+1911445,2026-01-30 Lens-Le Havre,SecondHalf,91,3.0,Adrien Thomasson,Challenge,Unsuccessful,70.6,15.9,Le Havre,14
+1911445,2026-01-30 Lens-Le Havre,SecondHalf,96,43.0,Matthieu Udol,Interception,Successful,48.7,95.4,Le Havre,8
+1911445,2026-01-30 Lens-Le Havre,SecondHalf,100,51.0,Florian Sotoca,Foul,Unsuccessful,61.7,26.0,Le Havre,8
+1911445,2026-01-30 Lens-Le Havre,SecondHalf,101,32.0,Rayan Fofana,Tackle,Successful,67.7,27.4,Le Havre,1
+1911457,2026-02-07 Lens-Rennes,FirstHalf,2,8.0,Mamadou Sangaré,Interception,Successful,65.7,3.5,Rennes,10
+1911457,2026-02-07 Lens-Rennes,FirstHalf,9,15.0,Florian Thauvin,Foul,Successful,43.8,10.5,Rennes,18
+1911457,2026-02-07 Lens-Rennes,FirstHalf,9,43.0,Wesley Saïd,Foul,Successful,63.8,90.3,Rennes,0
+1911457,2026-02-07 Lens-Rennes,FirstHalf,12,53.0,Samson Baidoo,Interception,Successful,55.7,30.7,Rennes,2
+1911457,2026-02-07 Lens-Rennes,FirstHalf,14,45.0,Matthieu Udol,Foul,Unsuccessful,82.4,96.8,Rennes,4
+1911457,2026-02-07 Lens-Rennes,FirstHalf,15,22.0,Mamadou Sangaré,Tackle,Unsuccessful,50.2,7.7,Rennes,3
+1911457,2026-02-07 Lens-Rennes,FirstHalf,16,35.0,Ruben Aguilar,Challenge,Unsuccessful,88.2,6.0,Rennes,0
+1911457,2026-02-07 Lens-Rennes,FirstHalf,16,38.0,Adrien Thomasson,Challenge,Unsuccessful,88.2,13.2,Rennes,0
+1911457,2026-02-07 Lens-Rennes,FirstHalf,17,1.0,Mamadou Sangaré,Foul,Unsuccessful,57.7,37.2,Rennes,0
+1911457,2026-02-07 Lens-Rennes,FirstHalf,18,0.0,Ruben Aguilar,Foul,Successful,46.0,14.8,Rennes,7
+1911457,2026-02-07 Lens-Rennes,FirstHalf,24,7.0,Florian Thauvin,Foul,Successful,57.8,17.4,Rennes,7
+1911457,2026-02-07 Lens-Rennes,FirstHalf,25,45.0,Adrien Thomasson,Foul,Unsuccessful,91.1,91.6,Rennes,1
+1911457,2026-02-07 Lens-Rennes,FirstHalf,28,49.0,Matthieu Udol,Tackle,Unsuccessful,57.4,97.2,Rennes,3
+1911457,2026-02-07 Lens-Rennes,FirstHalf,30,17.0,Adrien Thomasson,Challenge,Unsuccessful,51.7,50.0,Rennes,3
+1911457,2026-02-07 Lens-Rennes,FirstHalf,31,5.0,Ruben Aguilar,Foul,Unsuccessful,43.4,11.3,Rennes,13
+1911457,2026-02-07 Lens-Rennes,FirstHalf,33,23.0,Ruben Aguilar,Foul,Unsuccessful,87.6,7.0,Rennes,16
+1911457,2026-02-07 Lens-Rennes,FirstHalf,34,12.0,Mamadou Sangaré,Tackle,Successful,43.8,5.8,Rennes,1
+1911457,2026-02-07 Lens-Rennes,FirstHalf,35,16.0,Adrien Thomasson,Foul,Unsuccessful,66.8,34.5,Rennes,1
+1911457,2026-02-07 Lens-Rennes,FirstHalf,36,34.0,Odsonne Édouard,Challenge,Unsuccessful,65.0,41.8,Rennes,7
+1911457,2026-02-07 Lens-Rennes,FirstHalf,39,52.0,Mamadou Sangaré,Interception,Successful,61.7,13.5,Rennes,4
+1911457,2026-02-07 Lens-Rennes,FirstHalf,42,8.0,Ismaëlo Ganiou,Interception,Successful,58.0,21.9,Rennes,6
+1911457,2026-02-07 Lens-Rennes,FirstHalf,42,38.0,Ruben Aguilar,Tackle,Unsuccessful,54.7,18.8,Rennes,0
+1911457,2026-02-07 Lens-Rennes,FirstHalf,42,39.0,Ruben Aguilar,Tackle,Successful,54.7,19.2,Rennes,0
+1911457,2026-02-07 Lens-Rennes,FirstHalf,44,1.0,Mamadou Sangaré,Tackle,Unsuccessful,45.3,27.8,Rennes,10
+1911457,2026-02-07 Lens-Rennes,FirstHalf,44,5.0,Ruben Aguilar,Foul,Successful,50.4,27.6,Rennes,0
+1911457,2026-02-07 Lens-Rennes,FirstHalf,45,14.0,Odsonne Édouard,Foul,Unsuccessful,79.1,74.6,Rennes,0
+1911457,2026-02-07 Lens-Rennes,FirstHalf,46,11.0,Mamadou Sangaré,Foul,Unsuccessful,40.9,39.2,Rennes,10
+1911457,2026-02-07 Lens-Rennes,SecondHalf,46,35.0,Ismaëlo Ganiou,Tackle,Successful,59.4,7.8,Rennes,14
+1911457,2026-02-07 Lens-Rennes,SecondHalf,46,36.0,Ismaëlo Ganiou,Foul,Successful,59.4,8.1,Rennes,0
+1911457,2026-02-07 Lens-Rennes,SecondHalf,51,0.0,Wesley Saïd,Foul,Unsuccessful,63.7,81.3,Rennes,6
+1911457,2026-02-07 Lens-Rennes,SecondHalf,53,40.0,Ismaëlo Ganiou,Interception,Successful,65.3,3.1,Rennes,8
+1911457,2026-02-07 Lens-Rennes,SecondHalf,55,19.0,Ruben Aguilar,Foul,Unsuccessful,43.7,3.4,Rennes,5
+1911457,2026-02-07 Lens-Rennes,SecondHalf,60,46.0,Matthieu Udol,Foul,Successful,50.0,81.4,Rennes,13
+1911457,2026-02-07 Lens-Rennes,SecondHalf,61,56.0,Allan Saint-Maximin,Foul,Unsuccessful,60.9,90.8,Rennes,2
+1911457,2026-02-07 Lens-Rennes,SecondHalf,63,53.0,Florian Thauvin,Foul,Successful,71.4,19.4,Rennes,4
+1911457,2026-02-07 Lens-Rennes,SecondHalf,70,11.0,Saud Abdulhamid,Foul,Successful,60.6,24.6,Rennes,6
+1911457,2026-02-07 Lens-Rennes,SecondHalf,76,17.0,Kyllian Antonio,Interception,Successful,58.8,4.4,Rennes,13
+1911457,2026-02-07 Lens-Rennes,SecondHalf,76,25.0,Mamadou Sangaré,Tackle,Successful,64.8,12.0,Rennes,0
+1911457,2026-02-07 Lens-Rennes,SecondHalf,83,32.0,Adrien Thomasson,Challenge,Unsuccessful,41.7,76.9,Rennes,24
+1911457,2026-02-07 Lens-Rennes,SecondHalf,83,52.0,Allan Saint-Maximin,Foul,Successful,55.3,4.1,Rennes,1
+1911457,2026-02-07 Lens-Rennes,SecondHalf,90,38.0,Adrien Thomasson,Foul,Successful,85.2,98.2,Rennes,8
+1911457,2026-02-07 Lens-Rennes,SecondHalf,91,34.0,Florian Sotoca,Tackle,Unsuccessful,47.0,51.0,Rennes,1
+1911457,2026-02-07 Lens-Rennes,SecondHalf,93,38.0,Florian Sotoca,Foul,Unsuccessful,81.8,12.6,Rennes,3
+1911469,2026-02-14 Paris FC-Lens,FirstHalf,1,47.0,Malang Sarr,Foul,Unsuccessful,60.4,49.8,Paris FC,5
+1911469,2026-02-14 Paris FC-Lens,FirstHalf,2,6.0,Saud Abdulhamid,Tackle,Unsuccessful,56.4,10.0,Paris FC,5
+1911469,2026-02-14 Paris FC-Lens,FirstHalf,9,18.0,Matthieu Udol,Interception,Successful,54.3,75.1,Paris FC,41
+1911469,2026-02-14 Paris FC-Lens,FirstHalf,13,56.0,Adrien Thomasson,Interception,Successful,63.1,72.1,Paris FC,21
+1911469,2026-02-14 Paris FC-Lens,FirstHalf,13,58.0,Adrien Thomasson,Tackle,Successful,63.6,86.6,Paris FC,0
+1911469,2026-02-14 Paris FC-Lens,FirstHalf,22,44.0,Saud Abdulhamid,Tackle,Successful,42.8,6.2,Paris FC,48
+1911469,2026-02-14 Paris FC-Lens,FirstHalf,28,49.0,Saud Abdulhamid,Foul,Unsuccessful,42.0,4.2,Paris FC,25
+1911469,2026-02-14 Paris FC-Lens,FirstHalf,30,44.0,Adrien Thomasson,Foul,Successful,68.2,90.0,Paris FC,8
+1911469,2026-02-14 Paris FC-Lens,FirstHalf,33,13.0,Matthieu Udol,Foul,Unsuccessful,83.1,72.0,Paris FC,6
+1911469,2026-02-14 Paris FC-Lens,FirstHalf,34,44.0,Malang Sarr,Interception,Successful,53.8,92.2,Paris FC,4
+1911469,2026-02-14 Paris FC-Lens,FirstHalf,37,0.0,Odsonne Édouard,Foul,Unsuccessful,59.3,97.0,Paris FC,8
+1911469,2026-02-14 Paris FC-Lens,FirstHalf,44,1.0,Adrien Thomasson,Foul,Successful,43.7,28.9,Paris FC,31
+1911469,2026-02-14 Paris FC-Lens,FirstHalf,45,47.0,Matthieu Udol,Foul,Unsuccessful,94.4,42.1,Paris FC,2
+1911469,2026-02-14 Paris FC-Lens,FirstHalf,47,19.0,Wesley Saïd,Foul,Unsuccessful,95.6,57.5,Paris FC,3
+1911469,2026-02-14 Paris FC-Lens,FirstHalf,49,4.0,Mamadou Sangaré,Interception,Successful,41.6,23.7,Paris FC,4
+1911469,2026-02-14 Paris FC-Lens,FirstHalf,49,15.0,Mamadou Sangaré,Foul,Successful,40.2,3.4,Paris FC,0
+1911469,2026-02-14 Paris FC-Lens,SecondHalf,45,18.0,Florian Thauvin,Challenge,Unsuccessful,55.7,51.3,Paris FC,4
+1911469,2026-02-14 Paris FC-Lens,SecondHalf,49,39.0,Andrija Bulatovic,Interception,Successful,78.1,74.7,Paris FC,7
+1911469,2026-02-14 Paris FC-Lens,SecondHalf,51,54.0,Adrien Thomasson,Challenge,Unsuccessful,51.4,13.9,Paris FC,7
+1911469,2026-02-14 Paris FC-Lens,SecondHalf,53,20.0,Florian Thauvin,Foul,Unsuccessful,41.8,33.0,Paris FC,4
+1911469,2026-02-14 Paris FC-Lens,SecondHalf,55,29.0,Florian Thauvin,Foul,Successful,62.5,14.6,Paris FC,7
+1911469,2026-02-14 Paris FC-Lens,SecondHalf,56,14.0,Saud Abdulhamid,Foul,Successful,90.0,35.7,Paris FC,0
+1911469,2026-02-14 Paris FC-Lens,SecondHalf,60,5.0,Odsonne Édouard,Challenge,Unsuccessful,70.4,55.6,Paris FC,14
+1911469,2026-02-14 Paris FC-Lens,SecondHalf,61,38.0,Andrija Bulatovic,Challenge,Unsuccessful,72.9,55.4,Paris FC,8
+1911469,2026-02-14 Paris FC-Lens,SecondHalf,61,47.0,Adrien Thomasson,Tackle,Unsuccessful,44.2,36.0,Paris FC,0
+1911469,2026-02-14 Paris FC-Lens,SecondHalf,64,38.0,Wesley Saïd,Foul,Unsuccessful,48.4,69.4,Paris FC,15
+1911469,2026-02-14 Paris FC-Lens,SecondHalf,74,51.0,Adrien Thomasson,Interception,Successful,59.4,26.5,Paris FC,29
+1911469,2026-02-14 Paris FC-Lens,SecondHalf,75,5.0,Adrien Thomasson,Challenge,Unsuccessful,44.2,74.4,Paris FC,4
+1911469,2026-02-14 Paris FC-Lens,SecondHalf,75,8.0,Andrija Bulatovic,Tackle,Unsuccessful,45.5,72.3,Paris FC,0
+1911469,2026-02-14 Paris FC-Lens,SecondHalf,79,52.0,Andrija Bulatovic,Interception,Successful,47.6,73.3,Paris FC,15
+1911469,2026-02-14 Paris FC-Lens,SecondHalf,81,57.0,Adrien Thomasson,Interception,Successful,60.3,13.5,Paris FC,18
+1911469,2026-02-14 Paris FC-Lens,SecondHalf,82,2.0,Andrija Bulatovic,Foul,Successful,69.2,28.5,Paris FC,0
+1911469,2026-02-14 Paris FC-Lens,SecondHalf,83,21.0,Matthieu Udol,Foul,Successful,69.4,81.6,Paris FC,0
+1911469,2026-02-14 Paris FC-Lens,SecondHalf,85,42.0,Malang Sarr,Tackle,Successful,43.8,67.4,Paris FC,1
+1911469,2026-02-14 Paris FC-Lens,SecondHalf,91,59.0,Abdallah Sima,Challenge,Unsuccessful,46.5,53.3,Paris FC,39
+1911469,2026-02-14 Paris FC-Lens,SecondHalf,92,45.0,Arthur Masuaku,Tackle,Successful,60.3,93.6,Paris FC,1
+1911474,2026-02-21 Lens-Monaco,FirstHalf,3,56.0,Florian Thauvin,Interception,Successful,44.2,19.6,Monaco,22
+1911474,2026-02-21 Lens-Monaco,FirstHalf,8,40.0,Andrija Bulatovic,Tackle,Successful,69.3,62.8,Monaco,22
+1911474,2026-02-21 Lens-Monaco,FirstHalf,15,52.0,Nidal Celik,Tackle,Successful,55.4,3.4,Monaco,6
+1911474,2026-02-21 Lens-Monaco,FirstHalf,16,41.0,Odsonne Édouard,Foul,Successful,43.0,27.6,Monaco,6
+1911474,2026-02-21 Lens-Monaco,FirstHalf,18,33.0,Adrien Thomasson,Tackle,Unsuccessful,93.8,26.2,Monaco,4
+1911474,2026-02-21 Lens-Monaco,FirstHalf,18,34.0,Adrien Thomasson,Tackle,Successful,93.8,26.2,Monaco,0
+1911474,2026-02-21 Lens-Monaco,FirstHalf,19,40.0,Matthieu Udol,Interception,Successful,69.3,78.9,Monaco,3
+1911474,2026-02-21 Lens-Monaco,FirstHalf,22,3.0,Saud Abdulhamid,Tackle,Unsuccessful,67.7,13.8,Monaco,14
+1911474,2026-02-21 Lens-Monaco,FirstHalf,22,4.0,Saud Abdulhamid,Foul,Unsuccessful,68.1,7.6,Monaco,0
+1911474,2026-02-21 Lens-Monaco,FirstHalf,24,21.0,Allan Saint-Maximin,Foul,Unsuccessful,60.8,90.1,Monaco,3
+1911474,2026-02-21 Lens-Monaco,FirstHalf,31,15.0,Andrija Bulatovic,Foul,Unsuccessful,63.6,20.1,Monaco,11
+1911474,2026-02-21 Lens-Monaco,FirstHalf,32,19.0,Odsonne Édouard,Foul,Successful,44.8,85.4,Monaco,10
+1911474,2026-02-21 Lens-Monaco,FirstHalf,40,22.0,Adrien Thomasson,Challenge,Unsuccessful,63.9,92.5,Monaco,14
+1911474,2026-02-21 Lens-Monaco,FirstHalf,45,22.0,Malang Sarr,Interception,Successful,74.4,88.2,Monaco,27
+1911474,2026-02-21 Lens-Monaco,FirstHalf,45,31.0,Andrija Bulatovic,Tackle,Successful,63.3,44.6,Monaco,1
+1911474,2026-02-21 Lens-Monaco,FirstHalf,46,32.0,Odsonne Édouard,Foul,Unsuccessful,85.4,88.7,Monaco,1
+1911474,2026-02-21 Lens-Monaco,FirstHalf,48,30.0,Matthieu Udol,Interception,Successful,48.0,87.6,Monaco,2
+1911474,2026-02-21 Lens-Monaco,SecondHalf,45,54.0,Florian Thauvin,Foul,Successful,87.2,9.7,Monaco,2
+1911474,2026-02-21 Lens-Monaco,SecondHalf,47,12.0,Ismaëlo Ganiou,Foul,Unsuccessful,88.5,46.4,Monaco,0
+1911474,2026-02-21 Lens-Monaco,SecondHalf,50,15.0,Andrija Bulatovic,Challenge,Unsuccessful,70.1,27.0,Monaco,13
+1911474,2026-02-21 Lens-Monaco,SecondHalf,54,1.0,Saud Abdulhamid,Tackle,Successful,65.8,20.6,Monaco,12
+1911474,2026-02-21 Lens-Monaco,SecondHalf,57,40.0,Florian Thauvin,Foul,Unsuccessful,73.8,90.0,Monaco,8
+1911474,2026-02-21 Lens-Monaco,SecondHalf,59,11.0,Nidal Celik,Tackle,Successful,63.2,6.2,Monaco,4
+1911474,2026-02-21 Lens-Monaco,SecondHalf,63,15.0,Abdallah Sima,Tackle,Successful,53.4,94.0,Monaco,31
+1911474,2026-02-21 Lens-Monaco,SecondHalf,67,43.0,Abdallah Sima,Foul,Unsuccessful,51.3,83.4,Monaco,17
+1911474,2026-02-21 Lens-Monaco,SecondHalf,73,38.0,Saud Abdulhamid,Foul,Unsuccessful,90.5,37.6,Monaco,5
+1911474,2026-02-21 Lens-Monaco,SecondHalf,75,23.0,Ismaëlo Ganiou,Foul,Unsuccessful,44.2,12.1,Monaco,5
+1911474,2026-02-21 Lens-Monaco,SecondHalf,76,57.0,Andrija Bulatovic,Foul,Unsuccessful,63.8,6.5,Monaco,2
+1911474,2026-02-21 Lens-Monaco,SecondHalf,79,9.0,Matthieu Udol,Interception,Successful,65.2,87.7,Monaco,11
+1911474,2026-02-21 Lens-Monaco,SecondHalf,86,4.0,Abdallah Sima,Foul,Successful,70.8,54.4,Monaco,2
+1911474,2026-02-21 Lens-Monaco,SecondHalf,87,16.0,Adrien Thomasson,Tackle,Successful,58.6,15.1,Monaco,0
+1911474,2026-02-21 Lens-Monaco,SecondHalf,89,9.0,Malang Sarr,Tackle,Unsuccessful,48.1,50.3,Monaco,2
+1911474,2026-02-21 Lens-Monaco,SecondHalf,89,21.0,Abdallah Sima,Foul,Successful,71.6,90.7,Monaco,0
+1911474,2026-02-21 Lens-Monaco,SecondHalf,91,30.0,Florian Thauvin,Tackle,Successful,58.0,14.8,Monaco,0
+1911474,2026-02-21 Lens-Monaco,SecondHalf,91,36.0,Rayan Fofana,Foul,Successful,68.2,14.0,Monaco,0
+1911488,2026-02-27 Strasbourg-Lens,FirstHalf,3,21.0,Wesley Saïd,Foul,Successful,71.2,78.4,Strasbourg,28
+1911488,2026-02-27 Strasbourg-Lens,FirstHalf,6,6.0,Matthieu Udol,Interception,Successful,71.4,97.8,Strasbourg,9
+1911488,2026-02-27 Strasbourg-Lens,FirstHalf,6,38.0,Saud Abdulhamid,Tackle,Successful,82.3,2.5,Strasbourg,3
+1911488,2026-02-27 Strasbourg-Lens,FirstHalf,7,50.0,Wesley Saïd,Challenge,Unsuccessful,56.9,61.9,Strasbourg,2
+1911488,2026-02-27 Strasbourg-Lens,FirstHalf,9,40.0,Saud Abdulhamid,Interception,Successful,58.7,6.8,Strasbourg,24
+1911488,2026-02-27 Strasbourg-Lens,FirstHalf,17,34.0,Nidal Celik,Interception,Successful,60.4,15.0,Strasbourg,41
+1911488,2026-02-27 Strasbourg-Lens,FirstHalf,19,28.0,Adrien Thomasson,Challenge,Unsuccessful,68.5,84.8,Strasbourg,0
+1911488,2026-02-27 Strasbourg-Lens,FirstHalf,20,17.0,Odsonne Édouard,Foul,Unsuccessful,68.0,50.7,Strasbourg,5
+1911488,2026-02-27 Strasbourg-Lens,FirstHalf,22,31.0,Mamadou Sangaré,Foul,Unsuccessful,60.4,75.6,Strasbourg,14
+1911488,2026-02-27 Strasbourg-Lens,FirstHalf,24,56.0,Nidal Celik,Foul,Unsuccessful,44.4,26.8,Strasbourg,17
+1911488,2026-02-27 Strasbourg-Lens,FirstHalf,27,56.0,Matthieu Udol,Tackle,Unsuccessful,53.4,89.1,Strasbourg,13
+1911488,2026-02-27 Strasbourg-Lens,FirstHalf,28,1.0,Adrien Thomasson,Foul,Successful,66.8,81.0,Strasbourg,0
+1911488,2026-02-27 Strasbourg-Lens,FirstHalf,29,0.0,Adrien Thomasson,Tackle,Unsuccessful,72.3,19.0,Strasbourg,0
+1911488,2026-02-27 Strasbourg-Lens,FirstHalf,29,3.0,Adrien Thomasson,Foul,Successful,72.7,19.5,Strasbourg,0
+1911488,2026-02-27 Strasbourg-Lens,FirstHalf,29,58.0,Adrien Thomasson,Challenge,Unsuccessful,52.2,33.4,Strasbourg,2
+1911488,2026-02-27 Strasbourg-Lens,FirstHalf,33,13.0,Wesley Saïd,Challenge,Unsuccessful,49.0,72.6,Strasbourg,9
+1911488,2026-02-27 Strasbourg-Lens,FirstHalf,35,5.0,Mamadou Sangaré,Foul,Successful,62.0,32.0,Strasbourg,6
+1911488,2026-02-27 Strasbourg-Lens,FirstHalf,43,10.0,Mamadou Sangaré,Interception,Successful,70.1,17.8,Strasbourg,18
+1911488,2026-02-27 Strasbourg-Lens,FirstHalf,43,29.0,Wesley Saïd,Tackle,Successful,69.2,66.0,Strasbourg,1
+1911488,2026-02-27 Strasbourg-Lens,FirstHalf,44,43.0,Adrien Thomasson,Tackle,Unsuccessful,41.5,80.5,Strasbourg,1
+1911488,2026-02-27 Strasbourg-Lens,FirstHalf,45,19.0,Adrien Thomasson,Foul,Unsuccessful,70.4,11.8,Strasbourg,3
+1911488,2026-02-27 Strasbourg-Lens,SecondHalf,45,10.0,Florian Thauvin,Tackle,Successful,42.2,11.3,Strasbourg,4
+1911488,2026-02-27 Strasbourg-Lens,SecondHalf,46,2.0,Mamadou Sangaré,Foul,Unsuccessful,93.8,26.3,Strasbourg,3
+1911488,2026-02-27 Strasbourg-Lens,SecondHalf,47,6.0,Florian Thauvin,Foul,Successful,55.6,21.5,Strasbourg,6
+1911488,2026-02-27 Strasbourg-Lens,SecondHalf,48,48.0,Ismaëlo Ganiou,Interception,Successful,53.2,93.9,Strasbourg,2
+1911488,2026-02-27 Strasbourg-Lens,SecondHalf,50,58.0,Mamadou Sangaré,Interception,Successful,41.5,18.7,Strasbourg,10
+1911488,2026-02-27 Strasbourg-Lens,SecondHalf,57,41.0,Mamadou Sangaré,Interception,Successful,75.3,16.9,Strasbourg,24
+1911488,2026-02-27 Strasbourg-Lens,SecondHalf,63,3.0,Mamadou Sangaré,Interception,Successful,51.5,42.5,Strasbourg,7
+1911488,2026-02-27 Strasbourg-Lens,SecondHalf,63,10.0,Saud Abdulhamid,Tackle,Successful,88.2,15.4,Strasbourg,0
+1911488,2026-02-27 Strasbourg-Lens,SecondHalf,63,33.0,Adrien Thomasson,Tackle,Successful,63.0,11.9,Strasbourg,0
+1911488,2026-02-27 Strasbourg-Lens,SecondHalf,69,14.0,Adrien Thomasson,Challenge,Unsuccessful,83.2,19.8,Strasbourg,26
+1911488,2026-02-27 Strasbourg-Lens,SecondHalf,69,43.0,Nidal Celik,Interception,Successful,61.1,15.5,Strasbourg,1
+1911488,2026-02-27 Strasbourg-Lens,SecondHalf,71,25.0,Florian Thauvin,Foul,Unsuccessful,61.0,19.6,Strasbourg,9
+1911488,2026-02-27 Strasbourg-Lens,SecondHalf,72,40.0,Saud Abdulhamid,Tackle,Successful,58.3,36.4,Strasbourg,5
+1911488,2026-02-27 Strasbourg-Lens,SecondHalf,84,23.0,Saud Abdulhamid,Tackle,Successful,67.8,9.4,Strasbourg,65
+1911488,2026-02-27 Strasbourg-Lens,SecondHalf,89,56.0,Malang Sarr,Interception,Successful,43.4,86.3,Strasbourg,30
+1911488,2026-02-27 Strasbourg-Lens,SecondHalf,91,21.0,Matthieu Udol,Foul,Unsuccessful,85.8,16.8,Strasbourg,0
+1911488,2026-02-27 Strasbourg-Lens,SecondHalf,93,18.0,Abdallah Sima,Foul,Successful,46.0,12.6,Strasbourg,19
+1911491,2026-03-08 Lens-Metz,FirstHalf,1,16.0,Matthieu Udol,Foul,Unsuccessful,79.4,72.2,Metz,4
+1911491,2026-03-08 Lens-Metz,FirstHalf,2,12.0,Abdallah Sima,Tackle,Successful,64.8,82.1,Metz,2
+1911491,2026-03-08 Lens-Metz,FirstHalf,3,11.0,Adrien Thomasson,Tackle,Unsuccessful,73.7,86.2,Metz,2
+1911491,2026-03-08 Lens-Metz,FirstHalf,3,28.0,Mamadou Sangaré,Foul,Unsuccessful,70.3,70.7,Metz,0
+1911491,2026-03-08 Lens-Metz,FirstHalf,4,5.0,Nidal Celik,Foul,Unsuccessful,66.5,19.2,Metz,6
+1911491,2026-03-08 Lens-Metz,FirstHalf,10,26.0,Nidal Celik,Foul,Unsuccessful,72.6,15.2,Metz,22
+1911491,2026-03-08 Lens-Metz,FirstHalf,13,25.0,Abdallah Sima,Foul,Successful,74.4,73.0,Metz,14
+1911491,2026-03-08 Lens-Metz,FirstHalf,14,24.0,Nidal Celik,Foul,Unsuccessful,92.1,33.2,Metz,0
+1911491,2026-03-08 Lens-Metz,FirstHalf,24,14.0,Adrien Thomasson,Tackle,Successful,71.8,79.9,Metz,50
+1911491,2026-03-08 Lens-Metz,FirstHalf,27,3.0,Nidal Celik,Tackle,Successful,42.6,22.2,Metz,3
+1911491,2026-03-08 Lens-Metz,FirstHalf,27,18.0,Abdallah Sima,Foul,Successful,65.0,25.4,Metz,0
+1911491,2026-03-08 Lens-Metz,FirstHalf,32,20.0,Adrien Thomasson,Foul,Successful,43.2,68.8,Metz,9
+1911491,2026-03-08 Lens-Metz,FirstHalf,35,35.0,Mamadou Sangaré,Foul,Successful,69.7,12.2,Metz,0
+1911491,2026-03-08 Lens-Metz,FirstHalf,39,44.0,Mamadou Sangaré,Interception,Successful,78.6,6.1,Metz,5
+1911491,2026-03-08 Lens-Metz,FirstHalf,40,31.0,Malang Sarr,Foul,Unsuccessful,62.5,78.2,Metz,2
+1911491,2026-03-08 Lens-Metz,FirstHalf,45,24.0,Adrien Thomasson,Challenge,Unsuccessful,40.6,78.8,Metz,6
+1911491,2026-03-08 Lens-Metz,FirstHalf,48,30.0,Nidal Celik,Foul,Unsuccessful,55.2,17.2,Metz,16
+1911491,2026-03-08 Lens-Metz,SecondHalf,47,37.0,Mamadou Sangaré,Foul,Successful,43.9,46.5,Metz,11
+1911491,2026-03-08 Lens-Metz,SecondHalf,55,26.0,Mamadou Sangaré,Foul,Successful,58.6,7.8,Metz,6
+1911491,2026-03-08 Lens-Metz,SecondHalf,57,32.0,Amadou Haidara,Challenge,Unsuccessful,60.6,48.2,Metz,9
+1911491,2026-03-08 Lens-Metz,SecondHalf,58,57.0,Florian Thauvin,Interception,Successful,52.2,54.9,Metz,11
+1911491,2026-03-08 Lens-Metz,SecondHalf,59,17.0,Mamadou Sangaré,Foul,Unsuccessful,62.2,73.6,Metz,3
+1911491,2026-03-08 Lens-Metz,SecondHalf,63,19.0,Malang Sarr,Foul,Unsuccessful,53.8,80.6,Metz,10
+1911491,2026-03-08 Lens-Metz,SecondHalf,68,28.0,Saud Abdulhamid,Foul,Successful,71.0,31.8,Metz,10
+1911491,2026-03-08 Lens-Metz,SecondHalf,69,48.0,Matthieu Udol,Tackle,Successful,56.4,87.7,Metz,5
+1911491,2026-03-08 Lens-Metz,SecondHalf,70,0.0,Abdallah Sima,Foul,Unsuccessful,89.6,86.8,Metz,0
+1911491,2026-03-08 Lens-Metz,SecondHalf,71,17.0,Amadou Haidara,Foul,Unsuccessful,52.8,92.2,Metz,7
+1911491,2026-03-08 Lens-Metz,SecondHalf,75,44.0,Saud Abdulhamid,Challenge,Unsuccessful,64.1,7.0,Metz,23
+1911491,2026-03-08 Lens-Metz,SecondHalf,76,50.0,Rayan Fofana,Foul,Unsuccessful,54.8,9.7,Metz,7
+1911491,2026-03-08 Lens-Metz,SecondHalf,77,13.0,Matthieu Udol,Foul,Successful,69.1,88.6,Metz,1
+1911491,2026-03-08 Lens-Metz,SecondHalf,85,15.0,Florian Sotoca,Foul,Successful,50.0,53.2,Metz,32
+1911491,2026-03-08 Lens-Metz,SecondHalf,87,48.0,Anthony Bermont,Challenge,Unsuccessful,75.2,59.9,Metz,7
+1911491,2026-03-08 Lens-Metz,SecondHalf,89,4.0,Ismaëlo Ganiou,Foul,Successful,85.3,13.3,Metz,2
+1911491,2026-03-08 Lens-Metz,SecondHalf,91,2.0,Adrien Thomasson,Challenge,Unsuccessful,78.2,90.9,Metz,4
+1911500,2026-03-14 Lorient-Lens,FirstHalf,1,2.0,Florian Thauvin,Challenge,Unsuccessful,94.6,24.8,Lorient,0
+1911500,2026-03-14 Lorient-Lens,FirstHalf,4,25.0,Mamadou Sangaré,Challenge,Unsuccessful,59.2,26.4,Lorient,16
+1911500,2026-03-14 Lorient-Lens,FirstHalf,6,44.0,Nidal Celik,Foul,Unsuccessful,41.0,4.6,Lorient,8
+1911500,2026-03-14 Lorient-Lens,FirstHalf,7,38.0,Saud Abdulhamid,Challenge,Unsuccessful,68.9,10.7,Lorient,6
+1911500,2026-03-14 Lorient-Lens,FirstHalf,8,7.0,Nidal Celik,Foul,Unsuccessful,62.0,49.3,Lorient,3
+1911500,2026-03-14 Lorient-Lens,FirstHalf,20,32.0,Malang Sarr,Foul,Successful,53.9,87.6,Lorient,62
+1911500,2026-03-14 Lorient-Lens,FirstHalf,22,32.0,Nidal Celik,Foul,Unsuccessful,78.8,37.0,Lorient,2
+1911500,2026-03-14 Lorient-Lens,FirstHalf,25,3.0,Mamadou Sangaré,Foul,Successful,79.5,16.6,Lorient,6
+1911500,2026-03-14 Lorient-Lens,FirstHalf,26,20.0,Malang Sarr,Challenge,Unsuccessful,79.2,87.4,Lorient,0
+1911500,2026-03-14 Lorient-Lens,FirstHalf,26,37.0,Adrien Thomasson,Tackle,Successful,63.4,91.4,Lorient,2
+1911500,2026-03-14 Lorient-Lens,FirstHalf,28,15.0,Mamadou Sangaré,Tackle,Unsuccessful,65.6,83.9,Lorient,4
+1911500,2026-03-14 Lorient-Lens,FirstHalf,30,34.0,Odsonne Édouard,Foul,Unsuccessful,91.6,44.2,Lorient,3
+1911500,2026-03-14 Lorient-Lens,FirstHalf,32,40.0,,Foul,Successful,88.0,18.8,Lorient,1
+1911500,2026-03-14 Lorient-Lens,FirstHalf,35,7.0,Mamadou Sangaré,Foul,Successful,66.5,44.4,Lorient,3
+1911500,2026-03-14 Lorient-Lens,FirstHalf,36,7.0,Malang Sarr,Tackle,Successful,71.8,79.5,Lorient,0
+1911500,2026-03-14 Lorient-Lens,FirstHalf,37,41.0,Adrien Thomasson,Tackle,Unsuccessful,62.5,81.2,Lorient,8
+1911500,2026-03-14 Lorient-Lens,SecondHalf,47,32.0,Florian Thauvin,Challenge,Unsuccessful,75.2,11.2,Lorient,20
+1911500,2026-03-14 Lorient-Lens,SecondHalf,49,7.0,Abdallah Sima,Foul,Unsuccessful,72.2,87.2,Lorient,11
+1911500,2026-03-14 Lorient-Lens,SecondHalf,51,57.0,Mamadou Sangaré,Challenge,Unsuccessful,65.0,18.9,Lorient,11
+1911500,2026-03-14 Lorient-Lens,SecondHalf,52,16.0,Adrien Thomasson,Tackle,Successful,41.8,22.0,Lorient,0
+1911500,2026-03-14 Lorient-Lens,SecondHalf,53,4.0,Odsonne Édouard,Foul,Successful,51.7,47.6,Lorient,1
+1911500,2026-03-14 Lorient-Lens,SecondHalf,56,7.0,Mamadou Sangaré,Foul,Unsuccessful,64.8,30.2,Lorient,4
+1911500,2026-03-14 Lorient-Lens,SecondHalf,59,31.0,Nidal Celik,Tackle,Unsuccessful,63.4,6.2,Lorient,11
+1911500,2026-03-14 Lorient-Lens,SecondHalf,66,31.0,Saud Abdulhamid,Foul,Unsuccessful,76.0,13.4,Lorient,7
+1911500,2026-03-14 Lorient-Lens,SecondHalf,70,44.0,Amadou Haidara,Interception,Successful,56.4,83.0,Lorient,10
+1911500,2026-03-14 Lorient-Lens,SecondHalf,71,56.0,Abdallah Sima,Foul,Successful,72.3,60.6,Lorient,0
+1911500,2026-03-14 Lorient-Lens,SecondHalf,74,12.0,Saud Abdulhamid,Foul,Unsuccessful,54.8,14.6,Lorient,6
+1911500,2026-03-14 Lorient-Lens,SecondHalf,80,8.0,Saud Abdulhamid,Foul,Unsuccessful,72.9,8.9,Lorient,5
+1911500,2026-03-14 Lorient-Lens,SecondHalf,85,3.0,Erawan Garnier,Tackle,Successful,54.2,18.6,Lorient,3
+1911500,2026-03-14 Lorient-Lens,SecondHalf,97,32.0,Ismaëlo Ganiou,Foul,Unsuccessful,86.4,50.7,Lorient,2
+1911508,2026-03-20 Lens-Angers,FirstHalf,4,40.0,Matthieu Udol,Foul,Unsuccessful,73.8,86.3,Angers,26
+1911508,2026-03-20 Lens-Angers,FirstHalf,5,2.0,Ismaëlo Ganiou,Interception,Successful,55.4,29.3,Angers,2
+1911508,2026-03-20 Lens-Angers,FirstHalf,6,41.0,Nidal Celik,Tackle,Successful,60.3,7.3,Angers,2
+1911508,2026-03-20 Lens-Angers,FirstHalf,6,58.0,Florian Thauvin,Tackle,Unsuccessful,50.7,7.6,Angers,1
+1911508,2026-03-20 Lens-Angers,FirstHalf,12,29.0,Matthieu Udol,Tackle,Unsuccessful,96.4,93.0,Angers,19
+1911508,2026-03-20 Lens-Angers,FirstHalf,15,34.0,Florian Sotoca,Foul,Successful,74.0,83.2,Angers,6
+1911508,2026-03-20 Lens-Angers,FirstHalf,18,12.0,Adrien Thomasson,Foul,Unsuccessful,87.6,87.2,Angers,5
+1911508,2026-03-20 Lens-Angers,FirstHalf,18,58.0,Malang Sarr,Interception,Successful,60.0,64.7,Angers,5
+1911508,2026-03-20 Lens-Angers,FirstHalf,20,8.0,Florian Sotoca,Tackle,Unsuccessful,55.7,36.4,Angers,4
+1911508,2026-03-20 Lens-Angers,FirstHalf,21,23.0,Matthieu Udol,Foul,Successful,87.0,92.6,Angers,0
+1911508,2026-03-20 Lens-Angers,FirstHalf,22,31.0,Malang Sarr,Challenge,Unsuccessful,66.9,74.2,Angers,4
+1911508,2026-03-20 Lens-Angers,FirstHalf,25,40.0,Matthieu Udol,Tackle,Successful,61.7,92.0,Angers,14
+1911508,2026-03-20 Lens-Angers,FirstHalf,30,16.0,Saud Abdulhamid,Foul,Unsuccessful,55.6,92.5,Angers,17
+1911508,2026-03-20 Lens-Angers,FirstHalf,30,54.0,Nidal Celik,Tackle,Successful,46.3,5.6,Angers,5
+1911508,2026-03-20 Lens-Angers,FirstHalf,34,24.0,Matthieu Udol,Foul,Unsuccessful,61.0,65.0,Angers,13
+1911508,2026-03-20 Lens-Angers,FirstHalf,37,11.0,Nidal Celik,Interception,Successful,56.6,48.0,Angers,9
+1911508,2026-03-20 Lens-Angers,SecondHalf,49,3.0,Adrien Thomasson,Tackle,Successful,52.0,79.9,Angers,50
+1911508,2026-03-20 Lens-Angers,SecondHalf,49,58.0,Florian Thauvin,Tackle,Unsuccessful,76.2,31.8,Angers,2
+1911508,2026-03-20 Lens-Angers,SecondHalf,50,7.0,Saud Abdulhamid,Challenge,Unsuccessful,65.2,19.6,Angers,1
+1911508,2026-03-20 Lens-Angers,SecondHalf,50,9.0,Ismaëlo Ganiou,Challenge,Unsuccessful,58.4,23.7,Angers,0
+1911508,2026-03-20 Lens-Angers,SecondHalf,55,21.0,Adrien Thomasson,Challenge,Unsuccessful,63.0,6.4,Angers,12
+1911508,2026-03-20 Lens-Angers,SecondHalf,64,41.0,Saud Abdulhamid,Foul,Unsuccessful,80.2,4.7,Angers,23
+1911508,2026-03-20 Lens-Angers,SecondHalf,65,9.0,Matthieu Udol,Interception,Successful,64.7,87.7,Angers,7
+1911508,2026-03-20 Lens-Angers,SecondHalf,71,7.0,Abdallah Sima,Interception,Successful,79.3,13.3,Angers,12
+1911508,2026-03-20 Lens-Angers,SecondHalf,79,32.0,Andrija Bulatovic,Tackle,Successful,73.5,26.6,Angers,33
+1911508,2026-03-20 Lens-Angers,SecondHalf,80,54.0,Rayan Fofana,Foul,Successful,87.9,12.9,Angers,0
+1911508,2026-03-20 Lens-Angers,SecondHalf,86,28.0,Fode Sylla,Interception,Successful,69.1,51.1,Angers,9
+1911508,2026-03-20 Lens-Angers,SecondHalf,87,14.0,Andrija Bulatovic,Challenge,Unsuccessful,60.4,32.3,Angers,9
+1911508,2026-03-20 Lens-Angers,SecondHalf,88,3.0,Andrija Bulatovic,Foul,Successful,46.0,18.5,Angers,1
+1911508,2026-03-20 Lens-Angers,SecondHalf,90,4.0,Nidal Celik,Challenge,Unsuccessful,68.0,11.6,Angers,5
+1911508,2026-03-20 Lens-Angers,SecondHalf,90,12.0,Ismaëlo Ganiou,Foul,Unsuccessful,73.2,14.8,Angers,0
+1911508,2026-03-20 Lens-Angers,SecondHalf,93,15.0,Ismaëlo Ganiou,Foul,Unsuccessful,42.7,25.2,Angers,9
+1911522,2026-05-17 Lyon-Lens,FirstHalf,1,56.0,Arthur Masuaku,Tackle,Unsuccessful,88.8,95.4,Lyon,11
+1911522,2026-05-17 Lyon-Lens,FirstHalf,7,11.0,Kyllian Antonio,Tackle,Unsuccessful,66.6,5.1,Lyon,30
+1911522,2026-05-17 Lyon-Lens,FirstHalf,11,19.0,Saud Abdulhamid,Foul,Unsuccessful,58.8,2.8,Lyon,18
+1911522,2026-05-17 Lyon-Lens,FirstHalf,11,55.0,Malang Sarr,Tackle,Successful,43.0,92.2,Lyon,8
+1911522,2026-05-17 Lyon-Lens,FirstHalf,12,50.0,Andrija Bulatovic,Foul,Unsuccessful,60.4,28.0,Lyon,1
+1911522,2026-05-17 Lyon-Lens,FirstHalf,13,9.0,Florian Thauvin,Challenge,Unsuccessful,48.6,11.1,Lyon,1
+1911522,2026-05-17 Lyon-Lens,FirstHalf,18,14.0,Florian Sotoca,Foul,Successful,53.0,70.6,Lyon,10
+1911522,2026-05-17 Lyon-Lens,FirstHalf,26,4.0,Nidal Celik,Foul,Unsuccessful,61.2,28.8,Lyon,33
+1911522,2026-05-17 Lyon-Lens,FirstHalf,38,8.0,Florian Sotoca,Foul,Successful,48.6,94.6,Lyon,13
+1911522,2026-05-17 Lyon-Lens,FirstHalf,39,27.0,Nidal Celik,Interception,Successful,43.1,10.2,Lyon,2
+1911522,2026-05-17 Lyon-Lens,FirstHalf,52,16.0,Malang Sarr,Foul,Successful,65.8,45.6,Lyon,35
+1911522,2026-05-17 Lyon-Lens,SecondHalf,45,49.0,Florian Sotoca,Foul,Successful,51.1,12.3,Lyon,5
+1911522,2026-05-17 Lyon-Lens,SecondHalf,49,55.0,Andrija Bulatovic,Foul,Unsuccessful,61.4,72.0,Lyon,13
+1911522,2026-05-17 Lyon-Lens,SecondHalf,61,30.0,Florian Sotoca,Foul,Successful,64.8,89.0,Lyon,38
+1911522,2026-05-17 Lyon-Lens,SecondHalf,70,4.0,Abdallah Sima,Foul,Successful,41.2,10.6,Lyon,25
+1911522,2026-05-17 Lyon-Lens,SecondHalf,72,0.0,Wesley Saïd,Challenge,Unsuccessful,41.6,90.0,Lyon,2
+1911522,2026-05-17 Lyon-Lens,SecondHalf,76,6.0,Nidal Celik,Foul,Unsuccessful,53.6,8.0,Lyon,15
+1911530,2026-04-04 Lille-Lens,FirstHalf,6,3.0,Adrien Thomasson,Interception,Successful,61.9,86.7,Lille,28
+1911530,2026-04-04 Lille-Lens,FirstHalf,9,15.0,Wesley Saïd,Foul,Unsuccessful,46.1,82.5,Lille,0
+1911530,2026-04-04 Lille-Lens,FirstHalf,16,22.0,Malang Sarr,Tackle,Successful,63.6,90.4,Lille,10
+1911530,2026-04-04 Lille-Lens,FirstHalf,16,42.0,Wesley Saïd,Foul,Unsuccessful,58.4,91.9,Lille,2
+1911530,2026-04-04 Lille-Lens,FirstHalf,26,23.0,Nidal Celik,Foul,Unsuccessful,54.0,13.4,Lille,56
+1911530,2026-04-04 Lille-Lens,FirstHalf,33,18.0,Mamadou Sangaré,Challenge,Unsuccessful,68.8,57.0,Lille,8
+1911530,2026-04-04 Lille-Lens,FirstHalf,35,1.0,Florian Thauvin,Foul,Successful,41.6,80.2,Lille,1
+1911530,2026-04-04 Lille-Lens,FirstHalf,39,51.0,Nidal Celik,Foul,Unsuccessful,46.2,32.1,Lille,2
+1911530,2026-04-04 Lille-Lens,FirstHalf,45,9.0,Saud Abdulhamid,Foul,Successful,45.9,9.4,Lille,23
+1911530,2026-04-04 Lille-Lens,FirstHalf,48,27.0,Ismaëlo Ganiou,Tackle,Unsuccessful,50.0,8.2,Lille,3
+1911530,2026-04-04 Lille-Lens,FirstHalf,49,44.0,Adrien Thomasson,Foul,Unsuccessful,46.0,84.5,Lille,2
+1911530,2026-04-04 Lille-Lens,SecondHalf,47,50.0,Mamadou Sangaré,Foul,Unsuccessful,61.8,6.2,Lille,14
+1911530,2026-04-04 Lille-Lens,SecondHalf,51,23.0,Saud Abdulhamid,Tackle,Successful,46.4,6.2,Lille,5
+1911530,2026-04-04 Lille-Lens,SecondHalf,55,16.0,Mamadou Sangaré,Challenge,Unsuccessful,61.8,19.6,Lille,4
+1911530,2026-04-04 Lille-Lens,SecondHalf,55,17.0,Adrien Thomasson,Challenge,Unsuccessful,64.1,23.4,Lille,0
+1911530,2026-04-04 Lille-Lens,SecondHalf,55,19.0,Florian Thauvin,Tackle,Successful,68.6,26.6,Lille,0
+1911530,2026-04-04 Lille-Lens,SecondHalf,55,34.0,Adrien Thomasson,Challenge,Unsuccessful,52.9,86.3,Lille,1
+1911530,2026-04-04 Lille-Lens,SecondHalf,59,11.0,Allan Saint-Maximin,Foul,Successful,59.5,83.7,Lille,2
+1911530,2026-04-04 Lille-Lens,SecondHalf,61,57.0,Amadou Haidara,Foul,Unsuccessful,43.6,77.8,Lille,6
+1911530,2026-04-04 Lille-Lens,SecondHalf,67,31.0,Florian Sotoca,Foul,Unsuccessful,62.7,17.4,Lille,38
+1911530,2026-04-04 Lille-Lens,SecondHalf,68,41.0,Odsonne Édouard,Foul,Unsuccessful,92.1,36.2,Lille,4
+1911530,2026-04-04 Lille-Lens,SecondHalf,73,15.0,Saud Abdulhamid,Interception,Successful,58.4,7.9,Lille,4
+1911530,2026-04-04 Lille-Lens,SecondHalf,75,22.0,Odsonne Édouard,Foul,Successful,81.6,19.2,Lille,4
+1911530,2026-04-04 Lille-Lens,SecondHalf,80,59.0,Odsonne Édouard,Tackle,Unsuccessful,57.5,65.4,Lille,11
+1911530,2026-04-04 Lille-Lens,SecondHalf,83,40.0,Florian Sotoca,Tackle,Successful,69.7,7.1,Lille,16
+1911530,2026-04-04 Lille-Lens,SecondHalf,88,6.0,Rayan Fofana,Foul,Successful,65.5,65.6,Lille,1
+1911538,2026-05-13 Lens-Paris Saint-Germain,FirstHalf,2,20.0,Ruben Aguilar,Interception,Successful,51.6,28.2,PSG,16
+1911538,2026-05-13 Lens-Paris Saint-Germain,FirstHalf,7,26.0,Wesley Saïd,Interception,Successful,73.0,80.0,PSG,40
+1911538,2026-05-13 Lens-Paris Saint-Germain,FirstHalf,8,4.0,Mamadou Sangaré,Tackle,Successful,70.4,8.4,PSG,2
+1911538,2026-05-13 Lens-Paris Saint-Germain,FirstHalf,8,19.0,Matthieu Udol,Interception,Successful,72.2,93.8,PSG,0
+1911538,2026-05-13 Lens-Paris Saint-Germain,FirstHalf,10,39.0,Adrien Thomasson,Tackle,Successful,59.7,9.1,PSG,10
+1911538,2026-05-13 Lens-Paris Saint-Germain,FirstHalf,11,16.0,Matthieu Udol,Challenge,Unsuccessful,49.4,72.1,PSG,10
+1911538,2026-05-13 Lens-Paris Saint-Germain,FirstHalf,11,17.0,Mamadou Sangaré,Foul,Unsuccessful,49.2,68.8,PSG,0
+1911538,2026-05-13 Lens-Paris Saint-Germain,FirstHalf,14,36.0,Malang Sarr,Tackle,Unsuccessful,69.8,78.7,PSG,13
+1911538,2026-05-13 Lens-Paris Saint-Germain,FirstHalf,15,21.0,Adrien Thomasson,Tackle,Successful,64.1,81.8,PSG,10
+1911538,2026-05-13 Lens-Paris Saint-Germain,FirstHalf,17,9.0,Samson Baidoo,Tackle,Successful,57.8,29.4,PSG,7
+1911538,2026-05-13 Lens-Paris Saint-Germain,FirstHalf,17,23.0,Mamadou Sangaré,Tackle,Successful,70.8,4.7,PSG,1
+1911538,2026-05-13 Lens-Paris Saint-Germain,FirstHalf,22,53.0,Mamadou Sangaré,Foul,Successful,82.4,88.0,PSG,14
+1911538,2026-05-13 Lens-Paris Saint-Germain,FirstHalf,25,57.0,Adrien Thomasson,Challenge,Unsuccessful,63.1,88.7,PSG,12
+1911538,2026-05-13 Lens-Paris Saint-Germain,FirstHalf,30,4.0,Wesley Saïd,Foul,Unsuccessful,85.8,92.6,PSG,12
+1911538,2026-05-13 Lens-Paris Saint-Germain,FirstHalf,35,55.0,Ismaëlo Ganiou,Interception,Successful,40.9,4.9,PSG,19
+1911538,2026-05-13 Lens-Paris Saint-Germain,FirstHalf,36,23.0,Matthieu Udol,Challenge,Unsuccessful,42.1,81.1,PSG,6
+1911538,2026-05-13 Lens-Paris Saint-Germain,FirstHalf,39,54.0,Adrien Thomasson,Challenge,Unsuccessful,68.3,73.6,PSG,33
+1911538,2026-05-13 Lens-Paris Saint-Germain,FirstHalf,44,17.0,Abdallah Sima,Foul,Successful,71.3,90.6,PSG,22
+1911538,2026-05-13 Lens-Paris Saint-Germain,SecondHalf,47,19.0,Adrien Thomasson,Foul,Unsuccessful,56.7,50.0,PSG,26
+1911538,2026-05-13 Lens-Paris Saint-Germain,SecondHalf,52,44.0,Ismaëlo Ganiou,Tackle,Unsuccessful,75.9,6.6,PSG,27
+1911538,2026-05-13 Lens-Paris Saint-Germain,SecondHalf,54,25.0,Ismaëlo Ganiou,Foul,Unsuccessful,73.4,24.4,PSG,0
+1911538,2026-05-13 Lens-Paris Saint-Germain,SecondHalf,57,17.0,Mamadou Sangaré,Tackle,Successful,42.3,18.4,PSG,22
+1911538,2026-05-13 Lens-Paris Saint-Germain,SecondHalf,70,26.0,Ismaëlo Ganiou,Tackle,Successful,60.8,23.8,PSG,127
+1911538,2026-05-13 Lens-Paris Saint-Germain,SecondHalf,73,0.0,Ismaëlo Ganiou,Tackle,Successful,75.2,7.8,PSG,1
+1911538,2026-05-13 Lens-Paris Saint-Germain,SecondHalf,73,38.0,Malang Sarr,Interception,Successful,41.5,96.3,PSG,8
+1911538,2026-05-13 Lens-Paris Saint-Germain,SecondHalf,73,54.0,Ruben Aguilar,Tackle,Successful,81.5,7.8,PSG,0
+1911538,2026-05-13 Lens-Paris Saint-Germain,SecondHalf,74,46.0,Ruben Aguilar,Interception,Successful,52.7,9.8,PSG,0
+1911538,2026-05-13 Lens-Paris Saint-Germain,SecondHalf,79,21.0,Ismaëlo Ganiou,Foul,Unsuccessful,67.4,23.1,PSG,48
+1911538,2026-05-13 Lens-Paris Saint-Germain,SecondHalf,81,19.0,Abdallah Sima,Foul,Unsuccessful,62.4,78.4,PSG,3
+1911538,2026-05-13 Lens-Paris Saint-Germain,SecondHalf,82,49.0,Adrien Thomasson,Tackle,Successful,84.5,84.9,PSG,11
+1911538,2026-05-13 Lens-Paris Saint-Germain,SecondHalf,83,19.0,Ismaëlo Ganiou,Interception,Successful,57.9,81.7,PSG,5
+1911538,2026-05-13 Lens-Paris Saint-Germain,SecondHalf,87,54.0,Adrien Thomasson,Foul,Unsuccessful,79.6,35.6,PSG,16
+1911538,2026-05-13 Lens-Paris Saint-Germain,SecondHalf,89,10.0,Andrija Bulatovic,Foul,Unsuccessful,61.4,28.2,PSG,0
+1911538,2026-05-13 Lens-Paris Saint-Germain,SecondHalf,92,2.0,Mamadou Sangaré,Tackle,Unsuccessful,71.8,41.0,PSG,7
+1911546,2026-04-17 Lens-Toulouse,FirstHalf,1,4.0,Arthur Masuaku,Tackle,Successful,69.8,87.2,Toulouse,8
+1911546,2026-04-17 Lens-Toulouse,FirstHalf,1,8.0,Arthur Masuaku,Tackle,Successful,62.6,85.0,Toulouse,0
+1911546,2026-04-17 Lens-Toulouse,FirstHalf,1,35.0,Saud Abdulhamid,Foul,Successful,69.4,5.3,Toulouse,0
+1911546,2026-04-17 Lens-Toulouse,FirstHalf,2,25.0,Rayan Fofana,Tackle,Successful,84.2,79.4,Toulouse,0
+1911546,2026-04-17 Lens-Toulouse,FirstHalf,4,38.0,Saud Abdulhamid,Foul,Unsuccessful,68.8,46.6,Toulouse,5
+1911546,2026-04-17 Lens-Toulouse,FirstHalf,7,39.0,Wesley Saïd,Tackle,Successful,45.2,87.4,Toulouse,5
+1911546,2026-04-17 Lens-Toulouse,FirstHalf,7,42.0,Wesley Saïd,Foul,Unsuccessful,46.4,86.3,Toulouse,0
+1911546,2026-04-17 Lens-Toulouse,FirstHalf,7,59.0,Mamadou Sangaré,Interception,Successful,48.1,26.5,Toulouse,3
+1911546,2026-04-17 Lens-Toulouse,FirstHalf,8,56.0,Adrien Thomasson,Interception,Successful,68.2,57.7,Toulouse,1
+1911546,2026-04-17 Lens-Toulouse,FirstHalf,10,5.0,Adrien Thomasson,Foul,Successful,50.8,68.0,Toulouse,1
+1911546,2026-04-17 Lens-Toulouse,FirstHalf,17,7.0,Rayan Fofana,Foul,Unsuccessful,82.0,24.2,Toulouse,9
+1911546,2026-04-17 Lens-Toulouse,FirstHalf,20,49.0,Malang Sarr,Foul,Successful,41.2,72.4,Toulouse,9
+1911546,2026-04-17 Lens-Toulouse,FirstHalf,22,3.0,Rayan Fofana,Foul,Unsuccessful,88.2,14.8,Toulouse,3
+1911546,2026-04-17 Lens-Toulouse,FirstHalf,26,51.0,Wesley Saïd,Foul,Unsuccessful,79.8,83.8,Toulouse,3
+1911546,2026-04-17 Lens-Toulouse,FirstHalf,29,7.0,Florian Sotoca,Foul,Unsuccessful,95.3,46.6,Toulouse,1
+1911546,2026-04-17 Lens-Toulouse,FirstHalf,32,2.0,Matthieu Udol,Tackle,Unsuccessful,81.5,74.2,Toulouse,2
+1911546,2026-04-17 Lens-Toulouse,FirstHalf,36,57.0,Ismaëlo Ganiou,Tackle,Successful,71.0,27.2,Toulouse,1
+1911546,2026-04-17 Lens-Toulouse,FirstHalf,44,10.0,Arthur Masuaku,Foul,Unsuccessful,43.2,89.4,Toulouse,5
+1911546,2026-04-17 Lens-Toulouse,FirstHalf,47,49.0,Ismaëlo Ganiou,Foul,Successful,75.2,34.8,Toulouse,5
+1911546,2026-04-17 Lens-Toulouse,FirstHalf,49,19.0,Wesley Saïd,Tackle,Unsuccessful,92.4,82.3,Toulouse,1
+1911546,2026-04-17 Lens-Toulouse,FirstHalf,49,21.0,Arthur Masuaku,Foul,Unsuccessful,82.2,92.2,Toulouse,1
+1911546,2026-04-17 Lens-Toulouse,SecondHalf,46,7.0,Mamadou Sangaré,Tackle,Unsuccessful,83.0,14.6,Toulouse,3
+1911546,2026-04-17 Lens-Toulouse,SecondHalf,46,9.0,Ismaëlo Ganiou,Tackle,Successful,80.2,9.2,Toulouse,0
+1911546,2026-04-17 Lens-Toulouse,SecondHalf,59,0.0,Allan Saint-Maximin,Foul,Successful,79.8,65.0,Toulouse,14
+1911546,2026-04-17 Lens-Toulouse,SecondHalf,62,0.0,Adrien Thomasson,Tackle,Unsuccessful,85.3,69.9,Toulouse,2
+1911546,2026-04-17 Lens-Toulouse,SecondHalf,62,21.0,Saud Abdulhamid,Foul,Unsuccessful,59.6,10.0,Toulouse,2
+1911546,2026-04-17 Lens-Toulouse,SecondHalf,71,4.0,Ismaëlo Ganiou,Tackle,Successful,52.8,10.0,Toulouse,6
+1911546,2026-04-17 Lens-Toulouse,SecondHalf,72,23.0,Saud Abdulhamid,Foul,Successful,86.4,8.4,Toulouse,0
+1911546,2026-04-17 Lens-Toulouse,SecondHalf,77,40.0,Adrien Thomasson,Foul,Successful,48.4,40.6,Toulouse,3
+1911546,2026-04-17 Lens-Toulouse,SecondHalf,85,15.0,Matthieu Udol,Challenge,Unsuccessful,70.0,54.8,Toulouse,3
+1911546,2026-04-17 Lens-Toulouse,SecondHalf,85,18.0,Malang Sarr,Tackle,Successful,61.8,75.6,Toulouse,0
+1911546,2026-04-17 Lens-Toulouse,SecondHalf,86,39.0,Mamadou Sangaré,Foul,Successful,79.4,51.6,Toulouse,0
+1911555,2026-04-24 Brest-Lens,FirstHalf,5,36.0,Mamadou Sangaré,Interception,Successful,45.5,23.6,Brest,8
+1911555,2026-04-24 Brest-Lens,FirstHalf,8,54.0,Abdallah Sima,Foul,Unsuccessful,91.6,50.6,Brest,11
+1911555,2026-04-24 Brest-Lens,FirstHalf,10,2.0,Adrien Thomasson,Tackle,Unsuccessful,43.7,78.5,Brest,2
+1911555,2026-04-24 Brest-Lens,FirstHalf,16,19.0,Mamadou Sangaré,Tackle,Successful,72.4,17.3,Brest,5
+1911555,2026-04-24 Brest-Lens,FirstHalf,19,31.0,Ruben Aguilar,Tackle,Successful,64.2,23.8,Brest,7
+1911555,2026-04-24 Brest-Lens,FirstHalf,20,9.0,Malang Sarr,Interception,Successful,58.1,71.1,Brest,0
+1911555,2026-04-24 Brest-Lens,FirstHalf,22,13.0,Malang Sarr,Foul,Successful,43.4,60.8,Brest,3
+1911555,2026-04-24 Brest-Lens,FirstHalf,25,13.0,Adrien Thomasson,Foul,Successful,55.2,21.9,Brest,2
+1911555,2026-04-24 Brest-Lens,FirstHalf,33,22.0,Matthieu Udol,Interception,Successful,47.1,93.8,Brest,20
+1911555,2026-04-24 Brest-Lens,FirstHalf,36,9.0,Adrien Thomasson,Tackle,Successful,74.0,8.8,Brest,5
+1911555,2026-04-24 Brest-Lens,FirstHalf,36,42.0,Abdallah Sima,Foul,Unsuccessful,76.8,22.6,Brest,1
+1911555,2026-04-24 Brest-Lens,FirstHalf,37,5.0,Malang Sarr,Interception,Successful,41.0,70.6,Brest,2
+1911555,2026-04-24 Brest-Lens,FirstHalf,40,26.0,Arthur Masuaku,Interception,Successful,62.1,88.5,Brest,15
+1911555,2026-04-24 Brest-Lens,FirstHalf,43,46.0,Adrien Thomasson,Foul,Unsuccessful,56.4,51.7,Brest,10
+1911555,2026-04-24 Brest-Lens,FirstHalf,46,0.0,Adrien Thomasson,Foul,Unsuccessful,67.0,88.6,Brest,4
+1911555,2026-04-24 Brest-Lens,SecondHalf,54,31.0,Malang Sarr,Foul,Unsuccessful,54.7,64.2,Brest,34
+1911555,2026-04-24 Brest-Lens,SecondHalf,58,37.0,Saud Abdulhamid,Tackle,Successful,41.9,13.0,Brest,9
+1911555,2026-04-24 Brest-Lens,SecondHalf,61,9.0,Abdallah Sima,Foul,Unsuccessful,70.4,8.4,Brest,4
+1911555,2026-04-24 Brest-Lens,SecondHalf,64,43.0,Adrien Thomasson,Challenge,Unsuccessful,67.6,73.4,Brest,7
+1911555,2026-04-24 Brest-Lens,SecondHalf,64,50.0,Adrien Thomasson,Interception,Successful,80.5,87.9,Brest,1
+1911555,2026-04-24 Brest-Lens,SecondHalf,65,29.0,Samson Baidoo,Foul,Unsuccessful,40.6,65.6,Brest,0
+1911555,2026-04-24 Brest-Lens,SecondHalf,67,1.0,Saud Abdulhamid,Foul,Unsuccessful,66.5,3.6,Brest,1
+1911555,2026-04-24 Brest-Lens,SecondHalf,68,37.0,Saud Abdulhamid,Tackle,Unsuccessful,58.8,14.2,Brest,7
+1911555,2026-04-24 Brest-Lens,SecondHalf,69,24.0,Florian Thauvin,Challenge,Unsuccessful,74.9,24.8,Brest,1
+1911555,2026-04-24 Brest-Lens,SecondHalf,70,38.0,Odsonne Édouard,Interception,Successful,78.1,77.3,Brest,4
+1911555,2026-04-24 Brest-Lens,SecondHalf,72,0.0,Adrien Thomasson,Tackle,Successful,68.1,27.7,Brest,0
+1911555,2026-04-24 Brest-Lens,SecondHalf,72,17.0,Mamadou Sangaré,Challenge,Unsuccessful,46.7,9.0,Brest,3
+1911555,2026-04-24 Brest-Lens,SecondHalf,72,18.0,Saud Abdulhamid,Challenge,Unsuccessful,49.2,9.6,Brest,0
+1911555,2026-04-24 Brest-Lens,SecondHalf,72,23.0,Matthieu Udol,Tackle,Unsuccessful,53.3,62.2,Brest,1
+1911555,2026-04-24 Brest-Lens,SecondHalf,75,31.0,Ismaëlo Ganiou,Foul,Unsuccessful,91.9,53.2,Brest,6
+1911555,2026-04-24 Brest-Lens,SecondHalf,84,48.0,Samson Baidoo,Foul,Unsuccessful,59.2,23.4,Brest,26
+1911555,2026-04-24 Brest-Lens,SecondHalf,93,6.0,Allan Saint-Maximin,Foul,Successful,44.3,82.1,Brest,5
+1911568,2026-05-02 Nice-Lens,FirstHalf,0,36.0,Adrien Thomasson,Interception,Successful,71.5,95.5,Nice,0
+1911568,2026-05-02 Nice-Lens,FirstHalf,1,23.0,Saud Abdulhamid,Foul,Unsuccessful,66.4,11.4,Nice,0
+1911568,2026-05-02 Nice-Lens,FirstHalf,5,45.0,Adrien Thomasson,Tackle,Successful,82.2,9.2,Nice,17
+1911568,2026-05-02 Nice-Lens,FirstHalf,8,37.0,Matthieu Udol,Tackle,Unsuccessful,63.4,72.2,Nice,8
+1911568,2026-05-02 Nice-Lens,FirstHalf,9,57.0,Allan Saint-Maximin,Foul,Successful,57.4,75.2,Nice,9
+1911568,2026-05-02 Nice-Lens,FirstHalf,10,33.0,Mamadou Sangaré,Tackle,Unsuccessful,70.2,17.6,Nice,0
+1911568,2026-05-02 Nice-Lens,FirstHalf,18,11.0,Adrien Thomasson,Challenge,Unsuccessful,66.3,54.9,Nice,19
+1911568,2026-05-02 Nice-Lens,FirstHalf,18,55.0,Matthieu Udol,Foul,Unsuccessful,95.9,46.2,Nice,1
+1911568,2026-05-02 Nice-Lens,FirstHalf,21,21.0,Samson Baidoo,Tackle,Unsuccessful,63.0,13.3,Nice,5
+1911568,2026-05-02 Nice-Lens,FirstHalf,22,20.0,Malang Sarr,Interception,Successful,46.7,93.0,Nice,2
+1911568,2026-05-02 Nice-Lens,FirstHalf,24,21.0,Adrien Thomasson,Foul,Unsuccessful,44.7,34.0,Nice,1
+1911568,2026-05-02 Nice-Lens,FirstHalf,25,32.0,Florian Thauvin,Challenge,Unsuccessful,64.8,55.6,Nice,9
+1911568,2026-05-02 Nice-Lens,FirstHalf,28,41.0,Mamadou Sangaré,Tackle,Successful,71.6,16.2,Nice,8
+1911568,2026-05-02 Nice-Lens,FirstHalf,28,48.0,Florian Thauvin,Tackle,Unsuccessful,76.9,13.2,Nice,0
+1911568,2026-05-02 Nice-Lens,FirstHalf,34,24.0,Malang Sarr,Tackle,Successful,53.0,85.4,Nice,14
+1911568,2026-05-02 Nice-Lens,FirstHalf,40,21.0,Adrien Thomasson,Foul,Unsuccessful,73.4,8.5,Nice,6
+1911568,2026-05-02 Nice-Lens,FirstHalf,45,33.0,Adrien Thomasson,Tackle,Unsuccessful,42.2,47.4,Nice,0
+1911568,2026-05-02 Nice-Lens,FirstHalf,46,38.0,Adrien Thomasson,Tackle,Successful,63.1,74.0,Nice,8
+1911568,2026-05-02 Nice-Lens,SecondHalf,46,59.0,Odsonne Édouard,Challenge,Unsuccessful,72.8,91.8,Nice,2
+1911568,2026-05-02 Nice-Lens,SecondHalf,47,6.0,Odsonne Édouard,Interception,Successful,66.1,87.0,Nice,0
+1911568,2026-05-02 Nice-Lens,SecondHalf,48,36.0,Ismaëlo Ganiou,Tackle,Successful,67.8,12.6,Nice,9
+1911568,2026-05-02 Nice-Lens,SecondHalf,49,25.0,Mamadou Sangaré,Interception,Successful,58.1,32.5,Nice,4
+1911568,2026-05-02 Nice-Lens,SecondHalf,49,59.0,Matthieu Udol,Challenge,Unsuccessful,75.6,67.6,Nice,1
+1911568,2026-05-02 Nice-Lens,SecondHalf,50,3.0,Malang Sarr,Tackle,Successful,57.1,91.3,Nice,1
+1911568,2026-05-02 Nice-Lens,SecondHalf,52,20.0,Saud Abdulhamid,Tackle,Unsuccessful,69.7,28.5,Nice,0
+1911568,2026-05-02 Nice-Lens,SecondHalf,55,10.0,Malang Sarr,Tackle,Unsuccessful,72.6,26.2,Nice,1
+1911568,2026-05-02 Nice-Lens,SecondHalf,55,46.0,Malang Sarr,Foul,Successful,46.5,73.2,Nice,1
+1911568,2026-05-02 Nice-Lens,SecondHalf,56,43.0,Adrien Thomasson,Foul,Successful,68.4,76.4,Nice,2
+1911568,2026-05-02 Nice-Lens,SecondHalf,58,8.0,Odsonne Édouard,Foul,Unsuccessful,89.5,50.7,Nice,0
+1911568,2026-05-02 Nice-Lens,SecondHalf,61,17.0,Malang Sarr,Interception,Successful,44.9,78.7,Nice,11
+1911568,2026-05-02 Nice-Lens,SecondHalf,61,48.0,Malang Sarr,Interception,Successful,43.1,87.0,Nice,7
+1911568,2026-05-02 Nice-Lens,SecondHalf,63,10.0,Ismaëlo Ganiou,Foul,Unsuccessful,64.3,22.4,Nice,8
+1911568,2026-05-02 Nice-Lens,SecondHalf,65,55.0,Ismaëlo Ganiou,Foul,Successful,40.6,16.1,Nice,20
+1911568,2026-05-02 Nice-Lens,SecondHalf,71,33.0,Mamadou Sangaré,Interception,Successful,43.9,22.0,Nice,7
+1911568,2026-05-02 Nice-Lens,SecondHalf,71,59.0,Matthieu Udol,Foul,Unsuccessful,74.6,87.5,Nice,0
+1911568,2026-05-02 Nice-Lens,SecondHalf,78,51.0,Florian Thauvin,Foul,Successful,41.0,31.5,Nice,32
+1911568,2026-05-02 Nice-Lens,SecondHalf,86,9.0,Ruben Aguilar,Foul,Successful,45.8,9.6,Nice,10
+1911568,2026-05-02 Nice-Lens,SecondHalf,89,8.0,Abdallah Sima,Foul,Successful,43.6,17.6,Nice,19
+1911568,2026-05-02 Nice-Lens,SecondHalf,89,48.0,Malang Sarr,Foul,Successful,44.4,68.0,Nice,0
+1911575,2026-05-08 Lens-Nantes,FirstHalf,0,55.0,Matthieu Udol,Tackle,Successful,47.8,74.8,Nantes,1
+1911575,2026-05-08 Lens-Nantes,FirstHalf,12,59.0,Ismaëlo Ganiou,Interception,Successful,44.3,33.3,Nantes,13
+1911575,2026-05-08 Lens-Nantes,FirstHalf,17,10.0,Amadou Haidara,Foul,Unsuccessful,60.4,45.2,Nantes,5
+1911575,2026-05-08 Lens-Nantes,FirstHalf,20,25.0,Amadou Haidara,Foul,Unsuccessful,62.7,86.4,Nantes,11
+1911575,2026-05-08 Lens-Nantes,FirstHalf,28,15.0,Rayan Fofana,Foul,Unsuccessful,72.7,7.2,Nantes,15
+1911575,2026-05-08 Lens-Nantes,FirstHalf,29,54.0,Andrija Bulatovic,Tackle,Successful,49.8,34.6,Nantes,2
+1911575,2026-05-08 Lens-Nantes,FirstHalf,30,32.0,Malang Sarr,Foul,Unsuccessful,62.8,89.4,Nantes,0
+1911575,2026-05-08 Lens-Nantes,FirstHalf,33,13.0,Malang Sarr,Foul,Successful,52.8,75.7,Nantes,0
+1911575,2026-05-08 Lens-Nantes,FirstHalf,34,47.0,Wesley Saïd,Tackle,Unsuccessful,76.6,81.9,Nantes,6
+1911575,2026-05-08 Lens-Nantes,FirstHalf,34,53.0,Andrija Bulatovic,Foul,Unsuccessful,67.0,51.0,Nantes,1
+1911575,2026-05-08 Lens-Nantes,FirstHalf,37,30.0,Rayan Fofana,Foul,Successful,70.4,28.8,Nantes,4
+1911575,2026-05-08 Lens-Nantes,FirstHalf,40,18.0,Rayan Fofana,Foul,Unsuccessful,73.6,20.5,Nantes,3
+1911575,2026-05-08 Lens-Nantes,FirstHalf,41,50.0,Samson Baidoo,Challenge,Unsuccessful,52.6,52.3,Nantes,8
+1911575,2026-05-08 Lens-Nantes,FirstHalf,43,51.0,Malang Sarr,Foul,Unsuccessful,58.3,34.4,Nantes,1
+1911575,2026-05-08 Lens-Nantes,SecondHalf,45,26.0,Andrija Bulatovic,Challenge,Unsuccessful,51.7,73.2,Nantes,4
+1911575,2026-05-08 Lens-Nantes,SecondHalf,51,5.0,Abdallah Sima,Interception,Successful,54.1,23.5,Nantes,18
+1911575,2026-05-08 Lens-Nantes,SecondHalf,52,32.0,Abdallah Sima,Foul,Unsuccessful,73.6,41.2,Nantes,4
+1911575,2026-05-08 Lens-Nantes,SecondHalf,61,33.0,Matthieu Udol,Challenge,Unsuccessful,72.2,84.6,Nantes,7
+1911575,2026-05-08 Lens-Nantes,SecondHalf,61,47.0,Ruben Aguilar,Foul,Successful,56.6,32.7,Nantes,2
+1911575,2026-05-08 Lens-Nantes,SecondHalf,63,17.0,Ruben Aguilar,Foul,Unsuccessful,90.9,10.6,Nantes,0
+1911575,2026-05-08 Lens-Nantes,SecondHalf,69,25.0,Florian Sotoca,Foul,Unsuccessful,73.8,10.5,Nantes,4
+1911575,2026-05-08 Lens-Nantes,SecondHalf,69,58.0,Abdallah Sima,Foul,Unsuccessful,61.8,48.6,Nantes,0
+1911575,2026-05-08 Lens-Nantes,SecondHalf,74,17.0,Florian Sotoca,Challenge,Unsuccessful,74.1,85.1,Nantes,4
+1911575,2026-05-08 Lens-Nantes,SecondHalf,74,54.0,Abdallah Sima,Foul,Successful,81.3,73.4,Nantes,1
+1911575,2026-05-08 Lens-Nantes,SecondHalf,82,37.0,Florian Sotoca,Foul,Successful,58.8,25.6,Nantes,8
+1911575,2026-05-08 Lens-Nantes,SecondHalf,83,36.0,Malang Sarr,Foul,Unsuccessful,53.8,75.3,Nantes,0
+1911575,2026-05-08 Lens-Nantes,SecondHalf,87,25.0,Anthony Bermont,Tackle,Successful,71.4,15.8,Nantes,8
+1911575,2026-05-08 Lens-Nantes,SecondHalf,87,33.0,Matthieu Udol,Foul,Successful,64.9,67.5,Nantes,0
+1911575,2026-05-08 Lens-Nantes,SecondHalf,88,36.0,Malang Sarr,Interception,Successful,56.5,73.8,Nantes,2

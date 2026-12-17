@@ -1,4 +1,4 @@
 team,metric,value
 Lens,completed_passes_in_att_third,2991.0
 Lens,completed_passes_into_att_third,1222.0
-Lens,avg_pass_length,21.09754145021652
+Lens,avg_completed_pass_length_m,16.74

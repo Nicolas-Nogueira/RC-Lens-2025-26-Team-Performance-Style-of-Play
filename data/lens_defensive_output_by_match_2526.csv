@@ -1,0 +1,35 @@
+game_id,opponent,game,date,shots_allowed,shots_on_target_allowed,goals_allowed
+1911284,Lyon,2025-08-16 Lens-Lyon,2025-08-16,11,3,1
+1911276,Le Havre,2025-08-24 Le Havre-Lens,2025-08-24,18,6,1
+1911295,Brest,2025-08-29 Lens-Brest,2025-08-29,9,2,1
+1911348,PSG,2025-09-14 Paris Saint-Germain-Lens,2025-09-14,14,6,2
+1911360,Lille,2025-09-20 Lens-Lille,2025-09-20,17,3,0
+1911294,Rennes,2025-09-28 Rennes-Lens,2025-09-28,14,2,0
+1911301,Auxerre,2025-10-04 Auxerre-Lens,2025-10-04,18,2,1
+1911326,Paris FC,2025-10-19 Lens-Paris FC,2025-10-19,9,3,1
+1911306,Marseille,2025-10-25 Lens-Marseille,2025-10-25,18,4,2
+1911331,Metz,2025-10-29 Metz-Lens,2025-10-29,16,6,2
+1911351,Lorient,2025-11-02 Lens-Lorient,2025-11-02,12,3,0
+1911379,Monaco,2025-11-08 Monaco-Lens,2025-11-08,16,6,1
+1911390,Strasbourg,2025-11-22 Lens-Strasbourg,2025-11-22,7,1,0
+1911403,Angers,2025-11-30 Angers-Lens,2025-11-30,7,5,1
+1911389,Nantes,2025-12-06 Nantes-Lens,2025-12-06,10,4,1
+1911402,Nice,2025-12-14 Lens-Nice,2025-12-14,8,4,0
+1911425,Toulouse,2026-01-02 Toulouse-Lens,2026-01-02,8,2,0
+1911427,Auxerre,2026-01-17 Lens-Auxerre,2026-01-17,5,0,0
+1911439,Marseille,2026-01-24 Marseille-Lens,2026-01-24,10,5,3
+1911445,Le Havre,2026-01-30 Lens-Le Havre,2026-01-30,8,2,0
+1911457,Rennes,2026-02-07 Lens-Rennes,2026-02-07,14,1,1
+1911469,Paris FC,2026-02-14 Paris FC-Lens,2026-02-14,11,6,0
+1911474,Monaco,2026-02-21 Lens-Monaco,2026-02-21,10,5,3
+1911488,Strasbourg,2026-02-27 Strasbourg-Lens,2026-02-27,8,5,1
+1911491,Metz,2026-03-08 Lens-Metz,2026-03-08,5,0,0
+1911500,Lorient,2026-03-14 Lorient-Lens,2026-03-14,6,3,2
+1911508,Angers,2026-03-20 Lens-Angers,2026-03-20,16,5,1
+1911530,Lille,2026-04-04 Lille-Lens,2026-04-04,13,7,3
+1911546,Toulouse,2026-04-17 Lens-Toulouse,2026-04-17,5,2,2
+1911555,Brest,2026-04-24 Brest-Lens,2026-04-24,6,3,3
+1911568,Nice,2026-05-02 Nice-Lens,2026-05-02,9,2,1
+1911575,Nantes,2026-05-08 Lens-Nantes,2026-05-08,15,3,0
+1911538,PSG,2026-05-13 Lens-Paris Saint-Germain,2026-05-13,10,3,2
+1911522,Lyon,2026-05-17 Lyon-Lens,2026-05-17,16,4,0

@@ -1,4 +1,4 @@
-Interception,Tackle
-517,1467
-2479,4628
-2469,3922
+zone,AerialLost,AerialWon,Clearance,Interception,Tackle
+def,118,131,684,156,278
+mid,169,179,45,165,239
+att,113,97,0,41,120
